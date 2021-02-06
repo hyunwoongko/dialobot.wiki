@@ -32,8 +32,8 @@ multi-lingual model 관련
 해야할 일
 1. slot2response 방안에 대해서 좀 더 고민해볼 것..
 2. NLU 문헌 조사가 필요함 -> 발표 말고 wiki에 정리해서 다음 모임까지 작성해오기
-    - open domain QA & nlpprogress.com/english/question_answering + QA데이터 입출력 포맷 검토 -> 윤재님 & 현웅
-    - joint BERT & intent classification 관련 논문 -> 환석님 & 현웅
+    - open domain QA & nlpprogress.com/english/question_answering + QA데이터 입출력 포맷 검토 -> 윤재 & 현웅
+    - joint BERT & intent classification 관련 논문 -> 환석 & 현웅
 3. nlg
     - slot2response 관련 background -> 성현 & 현웅
     - paraphrase generation 데이터셋 & 모델(언어모델 뿐만 아니라.. 특화 된 모델!) 조사-> 영윤 & 현웅

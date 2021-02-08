@@ -6,7 +6,7 @@
     - 유저가 '날씨 알려줘'라고 했을 때 필요한 Slot이 위치와 시간이라면, 위치와 시간을 알아낼 수 있는 질문을 하여 slot을 채워야 한다.
 
 # 2. 논문리뷰
-
+- 논문 : https://arxiv.org/pdf/1902.10909.pdf
 ## 2-1 Abstract
 
 - Intent Classification과 Slot filling Task는 NLU에 필수 Task이다.

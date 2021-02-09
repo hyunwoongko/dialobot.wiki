@@ -36,7 +36,7 @@
            ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_dZhOvsAmLWOQ_3IvmCnmeqi5VbR7Nfya2w&usqp=CAU)    
    
            (1) Policy module로써, 사용자 발화에 대한 action 응답을 출력  
-           (2) 간단한 template기반으로 각 action을 자연어 발화로 변환
+           (2) 간단한 template기반으로 각 action을 자연어 발화로 변환   
            (3) T-5 모델에서 최종 답변 생성!   
         - 학습
         - 결과

@@ -28,7 +28,7 @@
           2. Schema guided approach -> 특정 schema를 설명하는 문장을 생성
           3. Slot에 대한 적은 수의 template를 정의 -> 발화 생성에 사용
         - 데이터셋
-          1. Shema-Guided dialogue dataset[논문 링크](https://arxiv.org/abs/1909.05855)[데이터 링크](https://github.com/google-research-datasets/dstc8-schema-guided-dialogue)
+          1. Shema-Guided dialogue dataset ([논문 링크](https://arxiv.org/abs/1909.05855), [데이터 링크](https://github.com/google-research-datasets/dstc8-schema-guided-dialogue))
              - 20k annotated multi-domain, tod conversations (사람과 virtual assistant 간의 대화임)
              - 은행, 약속, 여행, 날씨 등 20개 도메인에 대한 대화 데이터
              - intent, slot filling, dialogue state tracking, policy limitation learning(?이건 뭘까요), 답변 등이 tagging

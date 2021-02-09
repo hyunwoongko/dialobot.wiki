@@ -1,0 +1,141 @@
+- 현재 qa dataset들을 리스트업까지 했고, 그 중 현 프로젝트에 맞는 데이터셋을 추가적으로 추출해볼 예정입니다
+- 또한 현재 데이터셋 별 설명을 영어로 달아놓은 경우가 많은데, 이 또한 프로젝트에 맞는 데이터셋들에 대해서는 한국어 설명으로 업데이트 할 예정입니다
+- 0번 데이터셋들에 대한 설명은 현웅님의 nlp collections에서 가져온 한국어 데이터셋에 대한 설명입니다
+- dataset의 순서는 많이 사용된 순서로 추정됩니다
+- qa model은 추후 조사 후 추가 예정입니다
+
+## 1. QA Dataset
+|   |  Name   |                                  Description                                  |
+|:-:|:-------:|:------------------------------------------------------------------------------|
+|0|[KorQuAD 1.0](https://user-images.githubusercontent.com/38183241/106824070-5f655900-66c5-11eb-9561-e35c3888f844.png) | 대표적인 한국어 QA 데이터셋. SQuAD와 동일한 형식을 따름. 6만개 수준의 데이터셋.|
+|0|[KorQuAD 2.0](https://user-images.githubusercontent.com/38183241/106820608-f975d300-66be-11eb-9ad1-66d0442e9371.png) | 대표적인 한국어 QA 데이터셋. HTML 태그, Table 등이 포함된 복잡한 입력이 있기도 하며 지문이 여러개인 Multi-hop 등 다양한 문제를 해결하기 위한 데이터셋.|
+|0|[AIHub-MRC](https://www.aihub.or.kr/aidata/86)| 45만개 수준의 한국어 QA 데이터셋|
+|0|[AIHub-Commonsense](https://www.aihub.or.kr/aidata/84)| 10만개 수준의 한국어 QA 데이터셋|
+|1|SQuAD | collection of qa pairs derived from wikipedia articles <br> correct answers of questions can be any sequence of tokens in the given text <br> questions and answers are produced by humans|
+|2|GLUE | collection of 9 nlu tasks <br> single-sentence tasks (CoLA, SST-2)<br> paraphrasing task (MRPC, STS-B, QQP)<br> nli tasks (MNLI, QNLI, RTE, WNLI)|
+|3|MS MARCO | 실제 Bing question과 사람이 작성한 answer dataset이었는데, question, nlg, passage ranking, keyphrase extraction, crawling, conversational search dataset이 추가됨|
+|4|TriviaQA | wikipedia에서 수집한 text-based qa dataset<br> 문맥이 길고 정답이 지문 span prediction에서 직접 얻을 수 있지 않은 경우도 있기 때문에 기존의 SQuAD보다 challenging|
+|5|ConceptNet | word와 phrases를 이어주는 knowledge graph<br> designed to represent the general knowledge|
+|6|NewsQA | crowd-sourced mrc dataset of 120,000 qa pairs<br> CNN news articles<br> questions may be unanswerable|
+|7|RACE | english reading comprehension dataset for middle school & high school<br> 지문 / 질문 / 답이 포함되어 있는 4개의 보기 / 답 |
+|8|HotpotQA | 영문 위키피디아에서 수집한 qa dataset<br> crowd-sourced question<br> multi-hop question: 지문의 여기 저기에서 정보를 수집|
+|9|bAbI | 20가지 task로 이루어진 데이터셋<br> question / answer / set of facts
+|10|Natural Questions | google.com query와 그에 해당하는 wiki page 그에 해당하는 long, short answer<br> long & short answer 중 둘 다 비어있을 수도 있고, short answer만 비어있을 수도 있음|
+|11|MCTest | stories & associated questions ( multiple-choice reading comprehension )<br> Open-domain machine comprehension|
+|12|WikiQA | Wikipedia open-domain qa<br> set of question & sentence pairs on open-domain qa<br> Bing query logs / link to wiki page / wiki summary의 각 문장|
+|13|CoQA | 주어진 passage에 대한 question & answer + evidence<br> 지문이 주어지고 각각의 input text에 대해 정답의 span 정보 데이터|
+|14|SuperGLUE | GLUE와 유사하게 8개의 language understanding task<br> GLUE보다 더 어렵고, 더 다양한 task 제공|
+|15|[QuAC](https://paperswithcode.com/dataset/quac) | 14K crowdsourced QA dialog, 98K qa pair<br> interactive dialog btw two crowd workers<br> hidden wiki text에 대해 최대한 많이 알기위한 자유로운 질문을 하는 학생<br> short spans from text로 질문에 대한 답을 제공하는 선생|
+|16|CNN/Daily Mail | Cloze-style reading comprehension dataset<br> CNN & Daily Mail News data<br> Cloze-style : missing word has to be inferred<br> entity 처리가 된 passage / 엔티티 토큰으로 치환된 질문 / 해당되는 엔티티 토큰|
+|17|NarrativeQA | Title / Question / Answer / Summary snippet / Story snippet|
+|18|WebQuestions | google suggest api crawling question + AMTurk answers|
+|19|Quara | quora.com question 기반 400k question pairs<br> binary value indicating whether two questions are paraphrase or not|
+|20|[CommonsenseQA](https://paperswithcode.com/dataset/commonsenseqa) | Amazon Mechanical Turk로 생성한 상식 문제 데이터셋|
+|21|DROP | 크라우드소스 데이터<br> wikipedia article에서 수집된 passage와 질문과 그에 대한 답|
+|22|SimpleQuestions | factoid qa dataset(what, which 등등의 질문)<br> Freebase knowledge base (약간 상식 문제 느낌)|
+|23|CBT | Project Gutenberg의 book corpus 사용<br> 여러 문장을 context로 주고 query와 candidate, 그리고 answer 데이터|
+|24|BioASQ | question / human-annotated answers / relevant contexts on biomedical dataset|
+|25|CORD-19 | scholarly article about coronavirus |
+|26|[ATOMIC](https://homes.cs.washington.edu/~msap/atomic/) | commonsense if-then reasoning|
+|27|ROCStories | commonsense short(5-sent) stories<br> cloze test stories<br> endings collected by Mechanical Turk (right / wrong)<br> context와 그에 대한 옳은 결말과 틀린 결말 데이터셋|
+|28|COPA | open-domain commonsense causal reasoning<br> premise + 2 alternatives, task: select alternative that is more plausible|
+|29|QUASAR | QUASAR-S → fill-in-the-gaps questions collected from Stack Overflow<br> QUASAR-T → open-domain questions collected from various internet sources|
+|30|WinoGrande | crowdsourcing, trigger word가 있음<br> 대명사가 어떤 것을 가리키는지 찾는 task|
+|31|[WikiHop](https://paperswithcode.com/dataset/wikihop) | multi-hop qa dataset → document 여러개 거쳐서 답을 찾는 task<br> entities and relations / supporting documents are from WikiReading<br> 여러 candidate들이 주어지고 query와 뒷받침 문장 여러개가 주어지고 답이 주어짐|
+|32|[MLQA](https://paperswithcode.com/dataset/mlqa) |cross-lingual question answering dataset ( English, Arabic, German, Spanish, Hindi, Vietnamese, Simplified Chinese)<br> 동일한 qa dataset을 여러 언어로(평균적으로 질의응답별 4가지 다른 언어로 존재)|
+|33|MultiRC |short paragraphs, multi-sentence questions<br> paragraph의 여러 문장을 조합하면 답을 찾을 수 있는 task<br> 정답지의 갯수는 선제시X<br> 정답이 text의 span이라는 보장도 없다.<br> domain은 news, fiction, historical text 등 7 가지|
+|34|WikiReading | task: predict textual values from unstructured knowledge base wiki data<br> Document / Property / Answer|
+|35|e-SNLI | used for various goals, such as obtaining full sentence justifications of a model's decisions, improving universal sentence representations and transferring to out-of-domain NLI datasets<br> 전제, 가정, label이 주어지면 premise에서 중요하다고 생각되는 부분에 하이라이트, explanation 붙임|
+|36|BoolQ | qa dataset for yes/no question<br> question / passage / answer(yes/no)|
+|37|CosmosQA | commonsense-based reading comprehension<br> passage / question / multiple-choice +answer|
+|38|Semantic Scholar | titles & abstract of scientific papers from 1985 to 2017|
+|39|SPIDER | large-scale, cross-domain semantic parsing & text-to-SQL dataset|
+|40|MRQA 2019 | dataset for evaluating generalization capability<br> context 주고 question 주고 answer<br> SQuAD, NewsQA, TriviaQA, SearchQA, HotpotQA, NaturalQuestions<br> out-of-domain → BioASQ, DROP, DuoRC, RACE, RelationExtraction, TextbookQA<br> 각각의 데이터를 본인들 형식으로 수정|
+|41|[TrecQA](https://paperswithcode.com/dataset/trecqa) | Text Retrieval Conference Question Answering (TREC-8 ~ TREC-13)<br> Q: Who was Lincoln’s Secretary of State? / A: William Seward|
+|42|InsuranceQA | question answering dataset for the insurance domain|
+|43|QUASAR-T | 43013 open-domain trivia questions & their answers from various internet sources<br> answer → free-form spans of text, mostly noun phrases|
+|44|[TyDi QA](https://paperswithcode.com/dataset/tydi-qa) | 11 typologically diverse languages<br> multilingual dataset|
+|45|Social IQA | social common-sense intelligence<br> motivation, 다음에 일어날 일, emotional reaction 등을 추론하는 task<br> context / question / answer(multiple choice)|
+|46|WikiMovies | question answering for movies content|
+|47|ComplexWebQuestions | qa that require reasoning over multiple web snippets<br> interact with search engine / reading comprehensin task / semantic parsing task|
+|48|DuoRC | pairs of movie plots / each pair reflects two versions of same movie<br> 답이 없는 경우도 있고, 주어진 지문 외의 지식으로 답을 해야하는 경우도 있음|
+|49|DRCD | open domain traditional Chinese machine reading comprehension dataset<br> 중국어와 영어가 parallel로 passage, question, answer가 주어진다|
+|50|XQuAD | benchmark dataset for evaluating cross-lingual question answering performance<br> Spanish, German, Greek, Russian, Turkish, Arabic, Vietnamese, Thai, Chinese, Hindi<br>  Context paragraph with answer spans / Questions|
+|51|ELI5 | long-form question answering, part of Dodecadialogue<br> Question / Answer / Documents<br> Answer가 여러 문장|
+|52|[decaNLP](http://decanlp.com) | Natural Language Decathlon(10종 경기) Benchmark<br> qa, mt, summarization, nli, sentiment analysis, semantic role labeling, zero-shot relation extraction, goal-oriented dialogue, sp, common-sense pronoun resolution|
+|53|emrQA | 1M question-logical form / domain specific large-scale qa dataset<br> 데이터 생성을 logical form slot filling으로 한 것으로 보임<br> passage / question / answer|
+|54|QASC | qa focus on sentence composition<br> 8-way multiple-choice grade(?) school science<br> 과학 문제 / 정답 / annotated facts|
+|55|DREAM | multiple choice dialogue based reading comprehension examination dataset<br> collected from english-as-a-foreign-language examinations<br> dialogue / question / choices + answer|
+|56|BookTest | CBT(Children’s Book Test, 23번 데이터셋)와 유사하지만 60배 큰 데이터셋|
+|57|Who-did-What | news corpus에서 데이터 수집, CBT와 유사한 질문<br> 각각의 질문은 2개의 독립적인 기사(?) → 한 기사로는 맥락을 제공하고 동일한 사건에 대한 다른 기사로 query를 생성한다<br> Passage / Question / choices|
+|58|[ShARC](https://paperswithcode.com/dataset/sharc) | Conversational qa dataset, text containing rules<br> Category / Questions+Answer / Scenario / %|
+|59|CliCR | domain specific reading comprehension for cloze queries from clinical case reports|
+|60|[BREAK](https://paperswithcode.com/dataset/break) | complex question을 이해할 수 있게 하는 데이터셋<br> Question Decomposition Meaning Representation이 주어진다|
+|61|MathQA | AQuA dataset 개선<br> 질문 / 수식 스택 / argument 추가|
+|62|XQA | 90K qa pairs in 9 languages for cross-lingual open-domain qa<br> multilingual dataset → language / question / answer|
+|63|MetaQA | movie ontology based on WikiMovies dataset, 3-hop queries|
+|64|[CODAH](https://paperswithcode.com/dataset/codah) | Common-sense qa in SWAG style<br> 사람들이 피드백을 기반으로 직접 생성<br> Description을 주고 문장을 주면 이어서 나올 선지를 선택|
+|65|[PybMedQA](https://paperswithcode.com/dataset/pubmedqa) | yes/no/maybe로 대답할 수 있는 research question answer dataset<br> biomedical question answering dataset|
+|66|[MedHop](https://paperswithcode.com/dataset/medhop) | WikiHop과 유사하게 PubMed에서 수집한 biomedical qa dataset|
+|67|[CSQA](https://paperswithcode.com/dataset/csqa) | Complex Sequential QA<br> 1.6M turn으로 구성된 dialog dataset<br> 단일 튜플로 대답할 수 있는 질문들과는 달리 더 큰 subgraph가 필요한 질문들로 구성<br> Knowledge graph 사용|
+|68|[CLOTH](https://paperswithcode.com/dataset/cloth) | Cloze test by teacher → 빈칸에 들어갈 단어 찾기, 4지선다<br> middle, high school level english language exam|
+|69|[ComQA](https://paperswithcode.com/dataset/comqa) | Complex Factoid QA with Paraphrase Clusters<br> compositionality(합성성, 의미이론), temporal reasoning, comparison등의 task<br> WikiAnswers community QA platform에서 가져온 데이터<br>  -> 보통 search engine에서 답을 얻기 어려운 질문들도 포함되어있음|
+|70|[QuaRel](https://paperswithcode.com/dataset/quarel) | crowdsource 데이터, multiple-choice story questions|
+|71|[SelQA](https://paperswithcode.com/dataset/selqa) | crowdsource 데이터, sentence length answer drawn from 10 most prevalent topics in english wiki|
+|72|CovidQA | kaggle covid-19 dataset|
+|73|[TACRED](https://paperswithcode.com/dataset/tacred) | [dataset](https://raw.githubusercontent.com/yuhaozhang/tacred-relation/master/dataset/tacred/dev.json) <br> RE dataset, annotated by crowd workers<br> 각각의 type과 span이 tag로 달려있음|
+|74|[WikiConv](https://paperswithcode.com/dataset/wikiconv) | history of conversations between contributors to Wikipedia<br> Eng, German, Russian, Chinese, Greek 지원|
+|75|[QUASAR-S](https://paperswithcode.com/dataset/quasar-s) | QA by Search and Reading, Stack overflow<br> cloze-style queries on definitions of software entity tags on Stack overflow<br> 답은 정해진 4874 entity에서만 있음<br> Question / Answer / Context excerpt|
+|76|[ReClor](https://paperswithcode.com/dataset/reclor) | logical reasoning questions of standardized graduate admission exam<br> Context / Question / Option / Answer|
+|77|ReQA | Retrieval Question Answering, large set of document에서 답을 찾아오는 task<br> Question / Answer in context|
+|78|WIQA | What-If QA<br> perturbation(섭동, 천체의 궤도에 영향을 미치는 인력)을 설명하는 dataset|
+|79|FQuAD | French Native Reading Comprehension dataset on Wikipedia articles|
+|80|[QuaRTz](https://paperswithcode.com/dataset/quartz) | Crowdsourced dataset of multiple-choice on open domain qualitative relationship (더 많고 더 적고 증가하고 줄어들고 등의 관계를 알아내는 것)<br> 각 질문은 405개의 background sentences와 paired|
+|81|[Qulac](https://paperswithcode.com/dataset/qulac) | question for lack of clarity in open-domain information-seeking conversations<br> 모호한 질문이 들어왔을 때 좀 더 구체적으로 되묻는 데이터셋으로 추정|
+|82|[AmazonQA](https://paperswithcode.com/dataset/amazonqa) | 923k questions, Amazon dataset을 기반으로 review를 보았을 때 각각의 질문이 대답 가능한지 가능하지 않은지 태깅해줌<br> answers / Question text / Category / review-snippets|
+|83|ODSQA | open-domain spoken dataset in Chinese|
+|84|[SciREX](https://paperswithcode.com/dataset/scirex) | document level IE dataset|
+|85|[ANTIQUE](https://paperswithcode.com/dataset/antique) | 2626 open-domain non-factoid questions<br> yahoo 등에서 실제 유저들이 한 질문들로 구성|
+|86|[GenericsKB](https://paperswithcode.com/dataset/genericskb) | generic sentences dataset → generic은 ai 시스템에서 knowledge source로 쓰임|
+|87|[TechQA](https://paperswithcode.com/dataset/techqa) | domain-adaptation qa dataset for technical support domain<br> technical forum에서 사용자들이 한 질문들로 구성되어있음<br> IBM Developer, IBM Developer Works에서 가져옴|
+|88|CCPE-M | user와 assistant 간의 영어 발화 데이터<br> two paid crowd workers using wizard-of-oz methodology|
+|89|[MKQA](https://paperswithcode.com/dataset/mkqa) | Multilingual Knowledge QA<br> open-domain qa dataset, 26개 언어 지원 ( 한국어 포함 )|
+|90|[Mathematics dataset](https://paperswithcode.com/dataset/mathematics) | 수학 질문 & 답 데이터셋, 문제에 수식이 포함되어 있는 경우도 있고 없는 경우도 있음|
+|91|[TweetQA](https://paperswithcode.com/dataset/tweetqa) | journalist들이 뉴스 기사 작성을 위해 사용한 트윗들 수집<br> 인간 annotator들이 질문과 답을 작성, abstractive한 answer들 있음<br> task: read short tweet and question → output text phrase as answer|
+|92|[CQASUMM](https://paperswithcode.com/dataset/cqasumm) | Community QA Summarization<br> 4.4 mil Yahoo!로 생성한 dataset|
+|93|[FreebaseQA](https://paperswithcode.com/dataset/freebaseqa) | open-domain QA over Freebase knowledge graph, open-domain<br> trivia(Quiz) data를 Freebase에 맞게 고치고, human annotator가 verify|
+|94|[Quizbowl](https://paperswithcode.com/dataset/quizbowl) | multiple sentences, clues arranged by difficulty, identify entity<br> 지문이 여러 문장으로 주어지고, 질문이 포함되어 있음, 다 읽고 정답 맞추는 형식|
+|95|[X-WikiRE](https://paperswithcode.com/dataset/x-wikire) | multi-lingual relation extraction dataset<br> 독일어, 영어, 스페인어, 프랑스어, 이탈리아어 지원<br> ex. 아마존은 어디에 위치하는가 → context 보고 정답 맞추는 것|
+|96|[XTREME](https://paperswithcode.com/dataset/xtreme) | Cross-lingual TRansfer Evaluation of Multilingual Encoder<br> multilingual transfer learning<br> 40 typologically diverse language spanning 12 language families|
+|97|HeadQA |multi-choice qa, Spanish healthcare system 입사(?) 시험 data|
+|98|PEYMA | NER dataset, document from 10 news websites|
+|99|Almawave-SLU | Italian dataset for Spoken Language Understanding|
+|100|COVID-Q | CoVID-19 questions|
+|101|[ClarQ](https://paperswithcode.com/dataset/clarq) | Stackexchange에서 가져온 데이터|
+|102|JEC-QA | Legal Question Answering dataset from 중국 국가 법 시험|
+|103|[MATINF](https://paperswithcode.com/dataset/matinf) |Maternal and Infant dataset → 중국의 임신 육아 도메인 qa 데이터셋|
+|104|[ReviewQA](https://paperswithcode.com/dataset/reviewqa) | 호텔 리뷰 qa dataset|
+|105|SubjQA | subjective에 집중하는 qa dataset<br> books, movies, grocery, electronics, TripAdvisor 등 6개 도메인 데이터<br> question & review, span is highlighted as answer|
+|106|KLEJ | 9 eval task for Polish language understanding task|
+|107|[MultiReQA](https://paperswithcode.com/dataset/multireqa) | cross-domain eval for retrieval qa model<br> SearchQA, TriviaQA, TextbookQA 등의 데이터셋 포함, 몇몇은 테스트 데이터만 있음|
+|108|[OPIEC](https://paperswithcode.com/dataset/opiec) | Open Information Extraction Corpus<br> English Wikipedia로 만든 Open Information Extraction corpus<br> Pos tag, NER tag 등의 태그가 달려있음|
+|109|[ProtoQA](https://paperswithcode.com/dataset/protoqa) | common sense reasoning, FAMILY-FEUD라는 쇼에서 가져온 데이터, eval set은 크라우드 소싱|
+|110|[QReCC](https://paperswithcode.com/dataset/qrecc) | 14k conversation w| 81K qa pairs<br> TREC CAsT, QuAC, Google Natural Question에서 가져온 데이터<br> context-independent하게 query를 rewrite|
+|111|ScienceExamCER | 초중등 수준 과학 시험 데이터|
+|112|Shmoop Corpus | 231 stories paired with detailed summary for each chapter<br> cloze task, abstractive summarization task등이 있음|
+|113|[WikiSuggest](https://paperswithcode.com/dataset/wikisuggest) | 구글 suggest api를 사용해서 question 수집<br> google search가 위키에서 찾은 짧은 답을 가져오면 question / answer / wiki doc 생성<br> 정확한 답 없으면 prune|
+|114|[Dialog-based Language Learning dataset](https://paperswithcode.com/dataset/dialog-based-language-learning-dataset) | 모델이 학생처럼 학습할 수 있게, 질문하면 대답을 주고, 대답이 맞으면 보상을 주는 형식으로 (기본 정보나 질의응답에는 0, 정답이면 1을 태깅)|
+|115|MEDIQA-AnS | consumer health question  관련 question-driven summaries of answers|
+|116|MeQSum | dataset for medical question summarization|
+|117|MilkQA | dairy domain qa dataset, Portuguese|
+|118|NQuAD | Nuclear Question Answering Dataset|
+|119|NText | 8 mil word dataset in nuclear paper domain|
+|120|[OTT-QA](https://paperswithcode.com/dataset/ott-qa) | Open Table-and-text QA dataset<br> table이나 text를 웹에서 가져다가 대답을 해야되는 형식<br> HybridQA dataset에서 re-annotate한 것|
+|121|RELX | cross-lingual relation classification dataset in 영어, 프랑스어, 독일어, 스페인어, 터키어|
+|122|[SCDE](https://paperswithcode.com/dataset/scde) | 중국 학교 영어시험에서 가져온 human-created sentence cloze dataset|
+|123|[TupleInf Open IE Dataset](https://paperswithcode.com/dataset/tupleinf-open-ie-dataset) | Open IE tuples extracted from “Answering Complex Questions Using Open Information Extraction”|
+|124|[WikiHowQA](https://paperswithcode.com/dataset/wikihowqa) | Community based qa dataset<br> Joint Learning of Answer Selection and Answer Summary Generation in Community Question Answering이라는 논문에서 제안|
+|125|[XOR-TYDI QA](https://paperswithcode.com/dataset/xor-tydi-qa) | TyDi QA의 질문을 기반으로 생성한 cross-lingual dataset|
+
+
+## 2. QA Model

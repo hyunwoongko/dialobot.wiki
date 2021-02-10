@@ -19,14 +19,32 @@
 2. 논문
 
    - ```
-     Pushing the Limits of Paraphrastic Sentence Embeddings with Millions of Machine Translations
+     Learning Semantic Sentence Embeddings using Pair-wise Discriminator
+     
      ```
 
      - [논문 링크](https://www.aclweb.org/anthology/P18-1042/)
 
-수정중......
+     - [코드](https://github.com/dev-chauhan/PQG-pytorch/tree/orig-code) 
 
+     - 발표년도 : 2018
 
+     - 모델 구조
+
+       ![image](https://user-images.githubusercontent.com/55227984/107501521-d9707300-6bda-11eb-8c66-f5c8656f5532.png)
+
+     - 설명
+
+       - Paraphrase Generation on Quora의 sota 모델
+       - Local Loss는 디코더를 통해 나온 문장과 실제 정답 문장의 차이를 통해 발생된 Loss 이다.
+       - Global Loss는 실제 정답 문장과 디코더를 통해 나온 문장을 처음 인코딩을 할 때 사용했던 동일한 인코더에 넣어 이 둘의 차이를 통해 발생된 Loss 이다.
+       - 이렇게 Discriminator의 weight와 인코더의 weight를 공유함으로써 임베딩이 global과 local loss에 같이 영향을 받는 결과를 나타냄
+
+     - 결과
+
+       - ![image](https://user-images.githubusercontent.com/55227984/107508323-2d338a00-6be4-11eb-8919-17edba3f06bf.png)
+
+수정중....
 
 ### 데이터셋
 
@@ -54,8 +72,7 @@
   * 400,000개의 데이터셋 사용
   * 영어로만 제공
 
-* ## [Parabank](http://decomp.io/data/)
+* ## [Parabank](http://decomp.io/projects/parabank/)
 
   * 영어로만 이루어진 데이터셋으로 40억개의 문장으로 이루어진 데이터셋
-  * paranmt의 방식대로 nmt를 사용하여 데이터 생성. 하지만 human judgement paranmt 보다 더 좋은 데이터셋임을 증명
-
+  * paranmt의 방식대로 nmt를 사용하여 데이터 생성. 하지만 lexical constraints를 nmt decoding 방식에 적용하여 human judgement를 통해 paranmt 보다 더 좋은 데이터셋임을 증명

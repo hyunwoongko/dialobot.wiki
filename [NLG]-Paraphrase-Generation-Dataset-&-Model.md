@@ -36,8 +36,8 @@
      - 설명
 
        - Paraphrase Generation on Quora의 sota 모델
-       - Local Loss는 디코더를 통해 나온 문장과 실제 정답 문장의 차이를 통해 발생된 Loss 이다.
-       - Global Loss는 실제 정답 문장과 디코더를 통해 나온 문장을 처음 인코딩을 할 때 사용했던 동일한 인코더에 넣어 이 둘의 차이를 통해 발생된 Loss 이다.
+       - Local Loss는 디코더를 통해 나온 문장과 실제 정답 문장의 차이를 통해 발생된 Loss 
+       - Global Loss는 실제 정답 문장과 디코더를 통해 나온 문장을 처음 인코딩을 할 때 사용했던 동일한 인코더에 넣어 이 둘의 차이를 통해 발생된 Loss 
        - 이렇게 Discriminator의 weight와 인코더의 weight를 공유함으로써 임베딩이 global과 local loss에 같이 영향을 받는 결과를 나타냄
 
      - 결과

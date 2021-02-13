@@ -1,6 +1,7 @@
 - 현재 qa dataset들을 리스트업까지 했고, 그 중 현 프로젝트에 맞는 데이터셋을 추가적으로 추출해볼 예정입니다
 - 또한 현재 데이터셋 별 설명을 영어로 달아놓은 경우가 많은데, 이 또한 프로젝트에 맞는 데이터셋들에 대해서는 한국어 설명으로 업데이트 할 예정입니다
 - 0번 데이터셋들에 대한 설명은 현웅님의 nlp collections에서 가져온 한국어 데이터셋에 대한 설명입니다
+- +번은 다른 사이트에서 가져온 데이터셋 정보입니다 (나머지는 papers with code)
 - dataset의 순서는 많이 사용된 순서로 추정됩니다
 - qa model은 추후 조사 후 추가 예정입니다
 
@@ -11,6 +12,19 @@
 |0|[KorQuAD 2.0](https://user-images.githubusercontent.com/38183241/106820608-f975d300-66be-11eb-9ad1-66d0442e9371.png) | 대표적인 한국어 QA 데이터셋. HTML 태그, Table 등이 포함된 복잡한 입력이 있기도 하며 지문이 여러개인 Multi-hop 등 다양한 문제를 해결하기 위한 데이터셋.|
 |0|[AIHub-MRC](https://www.aihub.or.kr/aidata/86)| 45만개 수준의 한국어 QA 데이터셋|
 |0|[AIHub-Commonsense](https://www.aihub.or.kr/aidata/84)| 10만개 수준의 한국어 QA 데이터셋|
+|+|ARC | AI2Reasoning Challenge<br> grade-school level, multiple-choice science questions<br> Challenge Set & Easy Set: Challenge Set: questions answered incorrectly by both a retrieval-based algorithm and a word co-occurrence algorithm|
+|+|QAngaroo | WikiHop과 MedHop 데이터셋|
+|+|Story Cloze Test |dataset for story understanding that provides systems with four sentence stories and two possible endings<br> 네 문장으로 이루어진 지문에 두개의 결말을 주고 어떤게 맞는 결말인지|
+|+|SWAG |Situations With Adversarial Generations<br> grounded commonsense inference<br> video caption 주고 다음에 일어날 일  고르기|
+|+|Recipe QA |multimodal comprehension of cooking recipes|
+|+|DuReader |open-domain Chinese MRC dataset|
+|+|SearchQA |full pipeline of general question-answering<br> question / answer / meta-data|
+|+|AQuA |Algebraic word problem dataset|
+|+|Movie Dialog QA |closed-domain QA dataset asking templated questions about movies based on Wikipedia|
+|+|Movie Dialog Recommendations |questions asking for movie recommendations|
+|+|MTurk WikiMovies |closed-domain QA asking MTurk-derived questions on movies based on Wikipedia|
+|+|SQuAD2 |open-domain QA dataset answerable from given paragraph<br> 답을 주어진 문단에서 찾을 수 있는지 없는지 알 수 없음|
+|+|C3 |multiple-choice answering dataset in Chinese|
 |1|SQuAD | collection of qa pairs derived from wikipedia articles <br> correct answers of questions can be any sequence of tokens in the given text <br> questions and answers are produced by humans|
 |2|GLUE | collection of 9 nlu tasks <br> single-sentence tasks (CoLA, SST-2)<br> paraphrasing task (MRPC, STS-B, QQP)<br> nli tasks (MNLI, QNLI, RTE, WNLI)|
 |3|MS MARCO | 실제 Bing question과 사람이 작성한 answer dataset이었는데, question, nlg, passage ranking, keyphrase extraction, crawling, conversational search dataset이 추가됨|

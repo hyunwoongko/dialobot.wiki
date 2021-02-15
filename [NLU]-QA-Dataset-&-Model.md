@@ -5,7 +5,7 @@
 - 번호가 매겨 있는 dataset들의 순서는 많이 사용된 순서로 추정됩니다
 - qa model은 추후 조사 후 추가 예정입니다
 
-## 1. NLU Task 소개
+## 1. QA Task 소개
 Dialobot의 사용자가 사전에 문서들을 업로드 → 위키나 각 질문에서 주어지는 passage 느낌<br>
 챗봇의 사용자가 query를 입력하면 해당 질문의 의도(Intent)와 필요한 요소들(Entity)를 추출<br>
 → 의도 및 요소를 기준으로 필요한 맥락 정보가 포함된 문서 retrieve<br>

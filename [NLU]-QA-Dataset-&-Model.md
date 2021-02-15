@@ -1,5 +1,6 @@
 ## 0. 현황 / 진행사항
 - 현재 dialobot task와 유사하다고 판단되는 데이터셋을 추출 중에 있습니다
+- 데이터별 링크 추가
 - 0번 데이터셋들에 대한 설명은 현웅님의 nlp collections에서 가져온 한국어 데이터셋에 대한 설명입니다
 - +번은 [다른](http://nlpprogress.com/english/question_answering.html#open-domain-question-answering) [사이트](https://parl.ai/docs/tasks.html#qa-tasks)에서 가져온 데이터셋 정보입니다 (나머지는 [papers with code](https://paperswithcode.com/datasets?mod=texts&task=question-answering))
 - 번호가 매겨 있는 dataset들의 순서는 많이 사용된 순서로 추정됩니다

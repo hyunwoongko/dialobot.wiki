@@ -1,11 +1,34 @@
-- 현재 qa dataset들을 리스트업까지 했고, 그 중 현 프로젝트에 맞는 데이터셋을 추가적으로 추출해볼 예정입니다
-- 또한 현재 데이터셋 별 설명을 영어로 달아놓은 경우가 많은데, 이 또한 프로젝트에 맞는 데이터셋들에 대해서는 한국어 설명으로 업데이트 할 예정입니다
+## 0. 현황 / 진행사항
+- 현재 dialobot task와 유사하다고 판단되는 데이터셋을 추출 중에 있습니다
 - 0번 데이터셋들에 대한 설명은 현웅님의 nlp collections에서 가져온 한국어 데이터셋에 대한 설명입니다
-- +번은 다른 사이트에서 가져온 데이터셋 정보입니다 (나머지는 papers with code)
-- dataset의 순서는 많이 사용된 순서로 추정됩니다
+- +번은 [다른](http://nlpprogress.com/english/question_answering.html#open-domain-question-answering) [사이트](https://parl.ai/docs/tasks.html#qa-tasks)에서 가져온 데이터셋 정보입니다 (나머지는 [papers with code](https://paperswithcode.com/datasets?mod=texts&task=question-answering))
+- 번호가 매겨 있는 dataset들의 순서는 많이 사용된 순서로 추정됩니다
 - qa model은 추후 조사 후 추가 예정입니다
 
-## 1. QA Dataset
+## 1. NLU Task 소개
+Dialobot의 사용자가 사전에 문서들을 업로드 → 위키나 각 질문에서 주어지는 passage 느낌<br>
+챗봇의 사용자가 query를 입력하면 해당 질문의 의도(Intent)와 필요한 요소들(Entity)를 추출<br>
+→ 의도 및 요소를 기준으로 필요한 맥락 정보가 포함된 문서 retrieve<br>
+→ 하지만 Dialobot의 사용자가 애초에 업로드한 문서가 적으면 아예 retrieval을 굳이 안해도 업로드한 문서를 하나의 긴 passage로 처리 or 각각의 문장이나 한두문장을 하나의 세그먼트나 맥락 정보라고 생각하면 각 상황에 맞는 세그먼트를 retrieval할 수 있는 방법 고안
+
+## 2. QA Dataset
+### dialobot task와 조금 더 유사하다고 판단되는 데이터셋
+|   |  Name   |                                  Description                                  |
+|:-:|:-------:|:------------------------------------------------------------------------------|
+|0|[KorQuAD 1.0](https://user-images.githubusercontent.com/38183241/106824070-5f655900-66c5-11eb-9561-e35c3888f844.png) | 대표적인 한국어 QA 데이터셋. SQuAD와 동일한 형식을 따름. 6만개 수준의 데이터셋.|
+|0|[KorQuAD 2.0](https://user-images.githubusercontent.com/38183241/106820608-f975d300-66be-11eb-9ad1-66d0442e9371.png) | 대표적인 한국어 QA 데이터셋. HTML 태그, Table 등이 포함된 복잡한 입력이 있기도 하며 지문이 여러개인 Multi-hop 등 다양한 문제를 해결하기 위한 데이터셋.|
+|0|[AIHub-MRC](https://www.aihub.or.kr/aidata/86)| 45만개 수준의 한국어 QA 데이터셋|
+|0|[AIHub-Commonsense](https://www.aihub.or.kr/aidata/84)| 10만개 수준의 한국어 QA 데이터셋|
+|+|ARC | 다지선다 문제풀이 데이터셋|
+|+|Story Cloze Text | 지문과 두 개의 결말을 주고 어떤게 맞는지 결정|
+|+|DuReader | 중국어 MRC 데이터셋|
+|+|SearchQA | 카테고리, 검색결과, 질문과 정답 데이터셋|
+|+|SQuAD2 | 문단이 주어졌을 때 질문과 정답 데이터셋|
+|+|C3 | 중국어 다지선다 데이터셋|
+
+(작성중..)
+
+### 모든 데이터셋
 |   |  Name   |                                  Description                                  |
 |:-:|:-------:|:------------------------------------------------------------------------------|
 |0|[KorQuAD 1.0](https://user-images.githubusercontent.com/38183241/106824070-5f655900-66c5-11eb-9561-e35c3888f844.png) | 대표적인 한국어 QA 데이터셋. SQuAD와 동일한 형식을 따름. 6만개 수준의 데이터셋.|
@@ -152,4 +175,5 @@
 |125|[XOR-TYDI QA](https://paperswithcode.com/dataset/xor-tydi-qa) | TyDi QA의 질문을 기반으로 생성한 cross-lingual dataset|
 
 
-## 2. QA Model
+## 3. QA Model
+(진행중 ...)

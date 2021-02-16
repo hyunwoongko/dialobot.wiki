@@ -115,7 +115,7 @@
                   - 7 domain, 50 labeled utterances                  
         - 모델 설계
             - 그냥 GPT 모델에서 Dialog Act token을 입력해서 답변을 구함..
-            - ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdeepai.org%2Fpublication%2Ffew-shot-natural-language-generation-for-task-oriented-dialog&psig=AOvVaw37kROXe3zWC6_boK2quIXr&ust=1613584380482000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJi65rD87u4CFQAAAAAdAAAAABAD)
+            - ![](https://images.deepai.org/converted-papers/2002.12328/x3.png)
         - 학습
             - GPT-2-Medium (345M)
             - batch: 8, 8 * v100, 20 epochs

@@ -163,6 +163,7 @@ TOD가 가능해지려면 반드시 DB형태의 memory가 필수로 필요하다
                 - response generation
              - simpleTOD에서는 단일 모델로 end-to-end 구성
              - ![](https://www.programmersought.com/images/171/43883d169371027e137e37c853585c3b.png)
+             - ![](https://www.programmersought.com/images/244/1e8d2bafbe0fca275a7fdb1433996404.png)
         - 학습
              - 이 모델도 GPT-2 기반인데, TOD를 위한 task들을 구분하는 token을 이용해서, 각 state에 대한 end token이 나오는 것에 따라 처리를 수행
         - 결과

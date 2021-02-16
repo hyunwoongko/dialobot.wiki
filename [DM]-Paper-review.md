@@ -29,9 +29,25 @@
 #### 1.1.1. DSTC (Dialogue State Tracking Challenge)
 ![image](https://user-images.githubusercontent.com/38183241/108057549-200c1480-7096-11eb-8944-989a6e2c0a50.png)
 
-- 대화 스크립트가 주어지고, 이에 대한 Dialogue State를 반환하는 태스크
+- 대화 스크립트가 주어지고, 이에 대한 Dialogue State를 반환하는 태스크임.
 
 #### 1.1.2. WOZ (Wizard of Oz)
+![image](https://user-images.githubusercontent.com/38183241/108062412-1b972a00-709d-11eb-91c7-398796109537.png)
+
+- 마찬가지로 대화 스크립트가 주어지고 이에 대한 Dialogue State를 반환하는 태스크. 
+- Span에 대한 Annotation 정보가 추가되어 있음 (start / end 포지션 등)
+
+### 1.2. DST Model
+#### 1.2.1. BERT-DST (그림 한 장으로 설명)
+![image](https://user-images.githubusercontent.com/38183241/108062538-46817e00-709d-11eb-8b1a-9480d91bcfb6.png)
+
+- CLS 토큰으로 None / Don't care / Span 을 예측. 관련 entity가 입력에 있는지 없는지를 예측.
+- 각 토큰의 위치에서 출력되는 representation에 2개의 softmax regressor를 달아서 start(주황)와 end(파랑)를 예측하게 함.
+- 만약 CLS 토큰이 Span이라고 분류했다면, start(주황) 중 가장 높은 score를 나타낸 부분이 start, end(파랑) 중 가장 높은 score를 나타낸 부분이 end가 됨.
+
+<br><br>
+
+
 
 
 

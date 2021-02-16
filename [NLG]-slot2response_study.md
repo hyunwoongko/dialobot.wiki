@@ -164,6 +164,7 @@ few-shot learning 혹은 controllable generation이 필요...
              - simpleTOD에서는 단일 모델로 end-to-end 구성
              - ![](https://www.programmersought.com/images/171/43883d169371027e137e37c853585c3b.png)
         - 학습
+             - 이 모델도 GPT-2 기반인데, TOD를 위한 task들을 구분하는 token을 이용해서, 각 state에 대한 end token이 나오는 것에 따라 처리를 수행
         - 결과
         - 결론
     - `Recursive Template-based Frame Generation for Task Oriented Dialog`

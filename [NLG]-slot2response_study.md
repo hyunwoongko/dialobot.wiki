@@ -96,11 +96,47 @@
         - [코드 링크](https://github.com/pengbaolin/SC-GPT)
         - 발행일: 2020
         - 목적
+             - 목적 지향적 dialog generation
+             - 기존 template-based나 단순 확률 모델은 annotated data도 많이 필요하고, new domain에 적용 힘들다는 단점 있었음
+             - We present FEWSHOTWOZ, the first NLG benchmark to simulate the few-shot learning setting in task-oriented dialog system
+             - 이를 위해 SC-GPT 모델을 개발했고, 이 모델은 controllable text generation이 가능하다고 한다!
+             - Few domain-specific label만 가지고 few-shot learning이 가능
         - 데이터셋
+             - MultiWOZ (Multi-Domain Wizard-of-Oz, [링크](https://github.com/budzianowski/multiwoz)) 기반으로 새롭게 만든 FEWSHOTWOZ
+                 - 음식점, 호텔 등등...
+                     - 음식점 이름
+                     - 별점
+                     - 가격대
+                     - 전화번호 등...
+                 - 해당 정보가 있고.. 각 정보를 기반으로 multi-turn 대화 with meta information & intent
+              - Cambridge NLG dataset ([링크](https://github.com/shawnwun/RNNLG))
+                  - restaurant, hotel, laptop, tv 관련 주제의 slot-one sentence paired data
+              - FEWSHOTWOZ
+                  - 7 domain, 50 labeled utterances                  
         - 모델 설계
+            - 그냥 GPT 모델에서 Dialog Act token을 입력해서 답변을 구함..
+            - ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdeepai.org%2Fpublication%2Ffew-shot-natural-language-generation-for-task-oriented-dialog&psig=AOvVaw37kROXe3zWC6_boK2quIXr&ust=1613584380482000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJi65rD87u4CFQAAAAAdAAAAABAD)
         - 학습
+            - GPT-2-Medium (345M)
+            - batch: 8, 8 * v100, 20 epochs
+            - controllable ability를 극대화 하기 위해 3단계로 학습
+                - Massive plain language pre-training
+                    - 백본으로는 GPT-2, Massive text data인 OpenWebText 사용
+                    - 진짜처럼 문장 잘 생성하더라~
+                - Dialog-act controllable pre-training
+                    - Continuously pre-train 사용
+                    - Dialog act, response가 annoted된 데이터로 학습
+                    - SGD, MultiWOZ, Frame Corpus, Facebook Multilingual Dialog Copus 사용
+                    - 이 때, 위 그림과 같이 Dailog Act token + response를 하나의 문장으로 여기고 pre-train
+                - Finetuning
+                    - new domain을 위해.. domain specific 하게 fine-tuning을 하되, pre-trainng과 같은 방식으로 진행했다.. -> 걍 continuously pre-train을 특정 코퍼스로 했다;;
         - 결과
+            - 기존 GPT-2보다 잘 생성한다~
+            - Informativeness & Naturalness 평가 결과 human performance
+            - unseen domain에서 특히 대화를 잘 하더라..
         - 결론
+            - 이 모델은 그냥 dialog act (slot) 이 입력됐을 때 만들어야하는 질문을 생성하는 모델
+            - 간단하지만 대충해도 된다?는 느낌?;;..
     - `A Simple Language Model for Task-Oriented Dialogue`
         - [논문 링크](https://arxiv.org/pdf/2005.00796.pdf)
         - 발행일: 2020

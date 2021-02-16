@@ -38,7 +38,7 @@
 - Span에 대한 Annotation 정보가 추가되어 있음 (start / end 포지션 등)
 
 ### 1.2. DST Model
-#### 1.2.1. BERT-DST (그림 한 장으로 설명)
+#### 1.2.1. BERT-DST (Span Prediction)
 ![image](https://user-images.githubusercontent.com/38183241/108062538-46817e00-709d-11eb-8b1a-9480d91bcfb6.png)
 
 - CLS 토큰으로 None / Don't care / Span 을 예측. 관련 entity가 입력에 있는지 없는지를 예측.
@@ -47,7 +47,13 @@
 
 <br><br>
 
-#### 1.2.2. A SIMPLE BUT EFFECTIVE BERT MODEL FOR DIALOG STATE TRACKING ON RESOURCE-LIMITED SYSTEMS
+#### 1.2.2. A SIMPLE BUT EFFECTIVE BERT MODEL FOR DIALOG STATE TRACKING ON RESOURCE-LIMITED SYSTEMS (Classification)
+![image](https://user-images.githubusercontent.com/38183241/108064853-96157900-70a0-11eb-8249-730dd9869eb8.png)
+
+- User, System Utterance를 입력하는 것은 기존과 동일. 그러나 Candidate를 함께 입력해서 분류문제로 DST를 품.
+- 오른쪽 세그먼트에 Food=Chinese, Food=Australian, Food=Korean 등 모든 Candidate에 대해 인퍼런스 함 (엄청 느릴듯)
+- 결과적으로 CLS 토큰에서 뽑힌 Regression score가 최소 0.5 이상이라면, 해당 Candidate가 추출되었다고 판단함.
+
 
 
 

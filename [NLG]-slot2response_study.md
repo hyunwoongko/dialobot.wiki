@@ -25,10 +25,14 @@
         - 발행일: 2020
         - 목적
           1. 도메인에 독립적인 **단일 모델** 하나를 활용하여 자연어를 생성
-          2. Schema guided approach -> 특정 schema를 설명하는 문장을 생성
-          3. Slot에 대한 적은 수의 template를 정의 -> 발화 생성에 사용
+          2. 대화가 입력되면, 입력된 단어에 대한 slot을 생성
+          3. Slot에 대한 적은 수의 template를 정의 -> slot을 자연어 서술형태로 변현
+          4. 각 slot으로부터 생성된 자연어를 t5 model input으로 넣음
+          - template 예시
+            action: goodbye, template: have a safe ride!
+            action: confirm(dest=$X), template: you are going to $X
         - 데이터셋
-          1. Shema-Guided dialogue dataset ([논문 링크](https://arxiv.org/abs/1909.05855), [데이터 링크](https://github.com/google-research-datasets/dstc8-schema-guided-dialogue))
+          1. Shema-Guided dialogue dataset (SGD dataset, [논문 링크](https://arxiv.org/abs/1909.05855), [데이터 링크](https://github.com/google-research-datasets/dstc8-schema-guided-dialogue))
              - 20k annotated multi-domain, tod conversations (사람과 virtual assistant 간의 대화임)
              - 은행, 약속, 여행, 날씨 등 20개 도메인에 대한 대화 데이터
              - intent, slot filling, dialogue state tracking, policy limitation learning(?이건 뭘까요), 답변 등이 tagging
@@ -39,8 +43,18 @@
            (2) 간단한 template기반으로 각 action을 자연어 발화로 변환   
            (3) T-5 모델에서 최종 답변 생성!   
         - 학습
+             - 모델로 입력되는 slot을 3가지 방법으로 테스트해서 비교해봄
+                 - Naive representation
+                 - Schema guided representation
+                 - Template guided representation
+             - t5-small model (6 encoder - 6 decoder layers, 60M)
+             -
         - 결과
+             - 정성적 평가: 주어진 action에 대한 정보를 올바르게 표현하는가.. unseen slot에 대해서도 잘 표현할 수 있는가..
+             - 사람 평가: 크라우드소싱을 통해 대화를 하며 1-3점으로 informativeness & naturalness를 평가
         - 결론
+             - t5기반으로 하여, unseen의 slot에서도 자연스럽게 생성해낼 수 있었음
+             - template guided가 성능 제일 좋았음 -> NLG의 source로 완성된 문장 형태가 들어가는 것
     - `A Deep Ensemble Model with Slot Alignment for Sequence-to-Sequence Natural Language Generation`
         - [논문 링크](https://www.aclweb.org/anthology/N18-1014.pdf)
         - 발행일: 2018

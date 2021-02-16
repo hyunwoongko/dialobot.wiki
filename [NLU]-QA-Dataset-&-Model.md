@@ -1,5 +1,4 @@
 ## 0. 현황 / 진행사항
-- 데이터별 링크 추가중...
 - 0번 데이터셋들에 대한 설명은 현웅님의 nlp collections에서 가져온 한국어 데이터셋에 대한 설명입니다
 - +번은 [다른](http://nlpprogress.com/english/question_answering.html#open-domain-question-answering) [사이트](https://parl.ai/docs/tasks.html#qa-tasks)에서 가져온 데이터셋 정보입니다 (나머지는 [papers with code](https://paperswithcode.com/datasets?mod=texts&task=question-answering))
 - 번호가 매겨 있는 dataset들의 순서는 많이 사용된 순서(논문에 많이 인용된 순서)로 추정됩니다
@@ -19,12 +18,10 @@ Dialobot의 사용자가 사전에 문서들을 업로드 → 위키나 각 질�
 |2|0|[KorQuAD 2.0](https://user-images.githubusercontent.com/38183241/106820608-f975d300-66be-11eb-9ad1-66d0442e9371.png) | 대표적인 한국어 QA 데이터셋. HTML 태그, Table 등이 포함된 복잡한 입력이 있기도 하며 지문이 여러개인 Multi-hop 등 다양한 문제를 해결하기 위한 데이터셋.|
 |3|0|[AIHub-MRC](https://www.aihub.or.kr/aidata/86)| 45만개 수준의 한국어 QA 데이터셋|
 |4|0|[AIHub-Commonsense](https://www.aihub.or.kr/aidata/84)| 10만개 수준의 한국어 QA 데이터셋|
-|5|+|ARC | 다지선다 문제풀이 데이터셋|
-|6|+|Story Cloze Text | 지문과 두 개의 결말을 주고 어떤게 맞는지 결정|
-|7|+|DuReader | 중국어 MRC 데이터셋|
-|8|+|SearchQA | 카테고리, 검색결과, 질문과 정답 데이터셋|
-|9|+|SQuAD2 | 문단이 주어졌을 때 질문과 정답 데이터셋|
-|10|+|C3 | 중국어 다지선다 데이터셋|
+|5|+|[ARC](https://allenai.org/data/arc) | 다지선다 문제풀이 데이터셋|
+|6|+|[Story Cloze Text](https://competitions.codalab.org/competitions/15333) | 지문과 두 개의 결말을 주고 어떤게 맞는지 결정|
+|8|+|[SearchQA](https://arxiv.org/abs/1704.05179) | 카테고리, 검색결과, 질문과 정답 데이터셋|
+|9|+|[SQuAD2](https://github.com/facebookresearch/ParlAI/tree/master/parlai/tasks/squad2) | 문단이 주어졌을 때 질문과 정답 데이터셋|
 |11|1|[SQuAD](https://rajpurkar.github.io/SQuAD-explorer/) | 위키피디아에서 생성된 질문과 정답들<br> 정답은 주어진 지문 안에서 span으로 찾음|
 |12|2|[GLUE](https://paperswithcode.com/dataset/glue) | 내용 추가하기…|
 |13|3|[MS MARCO](https://microsoft.github.io/msmarco/) | Bing 질문과 사람이 작성한 정답 데이터셋|
@@ -85,6 +82,8 @@ Dialobot의 사용자가 사전에 문서들을 업로드 → 위키나 각 질�
 ### Cross-lingual / multilingual dataset
 |   |ref|  Name   |                                  Description                                  |
 |:-:|:-:|:-------:|:------------------------------------------------------------------------------|
+|7|+|[DuReader](https://ai.baidu.com/broad/subordinate?dataset=dureader) | 중국어 MRC 데이터셋|
+|10|+|[C3](https://dataset.org/c3/) | 중국어 다지선다 데이터셋|
 |1|32|[MLQA](https://paperswithcode.com/dataset/mlqa) | 영어, 아라비아어, 독일어, 스페인어, 힌디어, 베트남어, 중국어 간체에 대해서 동일한 qa dataset이 평균적으로 4가지 다른 언어로 존재|
 |2|44|[TyDi QA](https://paperswithcode.com/dataset/tydi-qa) | 11가지 언어 데이터셋|
 |3|49|[DRCD](https://paperswithcode.com/dataset/drcd) | 오픈도메인 독해 데이터셋, 중국어와 영어가 parallel하게 주어짐|
@@ -97,8 +96,6 @@ Dialobot의 사용자가 사전에 문서들을 업로드 → 위키나 각 질�
 |10|106|[KLEJ](https://paperswithcode.com/dataset/klej) | 폴란드어 자연어 이해 task 데이터셋|
 |11|121|[RELX](https://paperswithcode.com/dataset/relx) | 영어, 프랑스어, 독일어, 스페인어, 터키어로 구성된 관계 분류 데이터셋|
 |12|125|[XOR-TYDI QA](https://paperswithcode.com/dataset/xor-tydi-qa) | TyDi QA 질문을 기반으로 생성한 데이터셋, TyDi QA보다 다루는 언어는 더 적음|
-
-(작성중..)
 
 ### 모든 데이터셋
 |   |  Name   |                                  Description                                  |

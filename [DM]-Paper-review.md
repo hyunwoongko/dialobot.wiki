@@ -29,7 +29,8 @@
 #### 1.1.1. DSTC (Dialogue State Tracking Challenge)
 ![image](https://user-images.githubusercontent.com/38183241/108057549-200c1480-7096-11eb-8944-989a6e2c0a50.png)
 
-- 대화 스크립트가 주어지고, 이에 대한 Dialogue State를 반환하는 태스크임.
+- 전체 대화 스크립트가 입력으로 주어지고, 이에 대한 Dialogue State를 반환하는 태스크임.
+- **논의할 사항 : 유저가 DST 기능을 챗봇 빌더에서 쓰려면 Dialogue 전체를 입력해줘야 한다. → 너무 번거롭다.**
 
 #### 1.1.2. WOZ (Wizard of Oz)
 ![image](https://user-images.githubusercontent.com/38183241/108062412-1b972a00-709d-11eb-91c7-398796109537.png)

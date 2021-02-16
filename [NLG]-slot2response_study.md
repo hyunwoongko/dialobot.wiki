@@ -5,8 +5,8 @@ TOD가 단순 chit-chat보다 어려운 문제일 수 있을 것 같다.
 기존 chit-chat에서 가장 부재되어 있는 존재가 memory라고 생각하는데,
 TOD가 가능해지려면 반드시 DB형태의 memory가 필수로 필요하다.   
 또한 모든 domain에 대한 slot을 사전에 정의하는 것은 불가능할테고, 양질 + 다수의 데이터셋을 구축하는 것 역시 불가능할 것이다.   
-따라서.. dynamic하게 변하는 memory혹은 slot에 따라 문장을 유연하게 생성 <- 생성모델이 필수하고..
-few-shot learning 혹은 controllable generation이 필요...
+1. dynamic하게 변하는 memory혹은 slot에 따라 문장을 유연하게 생성 <- 생성모델이 필요하고..
+2. few-shot learning 혹은 controllable generation이 필요...
 ```
 
 1. 목적

@@ -132,5 +132,9 @@
 
 ## 2-3. 논문리뷰 : A Novel Bi-directional Interrelated Model for Joint Intent Detection and Slot Filling
 - 논문링크 : https://arxiv.org/pdf/1907.00390v1.pdf
+- 결과
+    ![image](https://user-images.githubusercontent.com/47970983/108200922-78a8e380-7162-11eb-986c-a11c02be4f9d.png)
 ## 2-4. 논문리뷰 : Joint Slot Filling and Intent Detection via Capsule Neural Networks
 - 논문링크 : https://arxiv.org/pdf/1812.09471v2.pdf
+- 결과
+    ![image](https://user-images.githubusercontent.com/47970983/108200960-88282c80-7162-11eb-8d87-93d697bfa2bf.png)

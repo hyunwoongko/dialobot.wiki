@@ -67,7 +67,7 @@
   * 위키피디아와 Quora Quenstion Pairs(QQP) 데이터셋에 기초하고 있음.
 
 * ### [Quora Question Pairs](https://www.quora.com/q/quoradata/First-Quora-Dataset-Release-Question-Pairs)
-![image](https://user-images.githubusercontent.com/55227984/108198860-80b35400-715f-11eb-99b4-3eb920d695e4.png)
+![Quora](https://user-images.githubusercontent.com/55227984/108199143-eacbf900-715f-11eb-9077-41a655217272.png)
   * Quora에 올라오는 여러 질문은 사실상 비슷한 질문이기 때문에 좋은 Answer를 주기 위해서는 새롭게 생성된 질문이 원래의 질문과 같은 의미인지 즉, paraphrase 한 것 인지 판단하는 것이 중요하기 때문에 kaggle competition에 사용
   * 400,000개의 데이터셋 사용
   * 영어로만 제공

@@ -2,7 +2,6 @@
 - 0번 데이터셋들에 대한 설명은 현웅님의 nlp collections에서 가져온 한국어 데이터셋에 대한 설명입니다
 - +번은 [다른](http://nlpprogress.com/english/question_answering.html#open-domain-question-answering) [사이트](https://parl.ai/docs/tasks.html#qa-tasks)에서 가져온 데이터셋 정보입니다 (나머지는 [papers with code](https://paperswithcode.com/datasets?mod=texts&task=question-answering))
 - 번호가 매겨 있는 dataset들의 순서는 많이 사용된 순서(논문에 많이 인용된 순서)로 추정됩니다
-- qa model은 추후 조사 후 추가 예정입니다
 
 ## 1. QA Task 소개
 Dialobot의 사용자가 사전에 문서들을 업로드 → 위키나 각 질문에서 주어지는 passage 느낌<br>
@@ -245,4 +244,89 @@ Dialobot의 사용자가 사전에 문서들을 업로드 → 위키나 각 질�
 
 
 ## 3. QA Model
-(진행중 ...)
+- Query-Reduction Networks For Question Answering
+	> - [paper](https://arxiv.org/pdf/1606.04582v6.pdf) 
+	> - 여러가지 사실에 근거해서 질의응답을 해결할 수 있는 모델 제안
+	> - RNN을 변형하여 단기, 장기 의존성을 모두 고려하여 여러 개의 사실을 가지고 문제를 해결하고, 기존의 질의를 더 압축한다
+	> - bAbI QA and dialog task에서 sota를 찍음
+- LUKE: Deep Contextualized Entity Representations with Entity-aware Self-attention
+	> - [paperswithcode](https://paperswithcode.com/paper/luke-deep-contextualized-entity), [paper](https://arxiv.org/pdf/2010.01057v1.pdf), [code](https://github.com/studio-ousia/luke)
+	> - bidirectional transformer를 사용해서 문맥 정보를 담고 있는 새로운 기학습된 표현법을 제안
+	> - pretraining task로는 BERT와 유사한 masked language model 관련 task를 수행하는데, 위키에서 수집한 entity-annotated 코퍼스에서 랜덤하게 마스킹된 단어와 엔티티들을 학습
+	> - entity-aware self-attention mechanism을 제안하는데, 어텐션을 계산할 때 token의 타입(단어, 엔티티)을 고려
+	> - Open Entity, TACRED, CoNLL-2003, ReCoRD, SQuAD 1.1 등의 데이터셋에 대해 sota 찍음
+- DEBERTA: Decoding-Enhanced BERT with Disentangled Attention
+> - [paperswithcode](https://paperswithcode.com/paper/deberta-decoding-enhanced-bert-with), [paper](https://arxiv.org/pdf/2006.03654v3.pdf ), [code](https://github.com/microsoft/DeBERTa)
+> - BERT와 RoBERTa 모델을 개선한 버전, 두가지 novel technique 제안
+> - disentangled attention mechanism: 각각의 단어를 두 개의 벡터를 가지고 표현하는데, 각각의 벡터는 내용과 위치 정보를 담는다
+> - enhanced masked decoder: decoding layer에서 절대적인 위치를 학습시키는데에 사용한다
+> - new virtual adversarial training method 제안
+> - MNLI, SQuAD, RACE에서 성능 향상을 보였고 SuperGLUE에서 사람보다 높은 성능을 냈다
+- TANDA: Transfer and Adapt Pre-Trained Transformer Model for Answer Sentence Selection
+	> - [paperswithcode](https://paperswithcode.com/paper/tanda-transfer-and-adapt-pre-trained), [paper](https://arxiv.org/pdf/1911.04118v2.pdf), [code](https://github.com/alexa/wqa_tanda)
+	> - 기학습된 트랜스포머 모델을 자연어처리 태스크에 맞게 파인튜닝하는 새로운 방법인 TANDA를 제안
+	> - 기학습된 모델을 large, high-quality dataset을 사용해서 general task로 transfer
+	> - 두번째 파인튜닝 과정에서는 transferred model을 target domain에 맞춰줌
+	> - WikiQA, TREC-QA에 sota
+- Question Directed Graph Attention Network for Numerical Reasoning over Text
+	> - [paperswithcode](https://paperswithcode.com/paper/question-directed-graph-attention-network-for), [paper](https://arxiv.org/pdf/2009.07448v1.pdf)
+	> - 덧셈, 뺄셈, 정렬, 숫자 세기 등 mrc 문제를 해결할 때 수리적인 문제를 해결하는 것은 자연어 이해 능력과 수리적인 계산 능력을 모두 요구하기 때문에 어려운 task임
+	> - 지문의 문맥과 질문을 다루기 위한 heterogeneous graph representation을 제안
+	> - multi-step numerical graph reasoning 방법으로 DROP등의 데이터셋에서 매우 좋은 성능을 냄
+- Multi-style Generative Reading Comprehension
+	> - [paperswithcode](https://paperswithcode.com/paper/multi-style-generative-reading-comprehension), [paper](https://arxiv.org/pdf/1901.02262v2.pdf)
+	> - generative reading comprehension은 텍스트로 주어진 근거들을 가지고 질문에 대답하는 독해능력과 생성 능력을 모두 필요로 함
+	> - multi-style abstractive summarization model인 Masque 제안
+	> - 기존의 RC 모델은 제공된 지문에서 정답 span을 찾아주는 방법이 대부분이었지만 해당 논문에서는 질문과 여러 지문들을 가지고 정답을 직접 생성하는 방법을 통해 더 다양한 answer style을 커버할 수 있음
+	> - 기존의 연구들에서는 각 정답 유형에 따라 각각의 특정 모델을 만들었는데 해당 논문에서는 multi-style로 핛브을 해서 포함된 모든 유형에 대한 NLG 능력을 향상시킴
+	> - MARCO 2.1의 QA task와 QA+NLG task와 NarrativeQA의 summary task에 대해 sota
+- Learning Dense Representations of Phrases at Scale
+	> - [paperswithcode](https://paperswithcode.com/paper/learning-dense-representations-of-phrases-at), [paper](https://arxiv.org/pdf/2012.12624v2.pdf), [code](https://github.com/jhyuklee/DensePhrases)
+	> - open-domain qa는 추론 과정에서 phrase retrieval을 하는데, 현재의 phrase retrieval model은 sparse representation에 의존
+	> - 해당 논문에서는 dense phrase representation을 제안
+	> - query-agnostic phrase representation과 question generation, 그리고 distillation을 통해 학습하고, global normalization을 위한 novel negative-sampling 방법을 사용, 전이학습을 위한 query-side fine-tuning을 진행
+	> - Natural Questions, WebQuestions, CuratedTrec, TriviaQA, SQuAD에서 sota
+	> - two-slot filling task에 적용한 결과 공유
+- SpanBERT: Improving Pre-training by Representing and Predicting Spans
+	> - [paperswithcode](https://paperswithcode.com/paper/spanbert-improving-pre-training-by), [paper](https://arxiv.org/pdf/1907.10529v3.pdf), [code](https://github.com/facebookresearch/SpanBERT)
+	> - 표현과 span 예측을 개선할 수 있는 pre-training method인 SpanBERT 제안
+	> - BERT를 확장시키는데 1. 랜덤한 토큰이 아닌 연속적이고 랜덤한 span을 마스킹, 2. 각각의 토큰에 의존하지 않고 masked span의 내용을 예측하기 위한 span boundary representation 학습
+	> - SQuAD 1.1, SQuAD 2.0 각각에 좋은 성능을 냈고, OntoNotes conference resolution task에서 sota, TACRED와 GLUE에서 성능 향상을 보임
+- UnitedQA: A Hybrid Approach for Open Domain Question Answering
+	> - [paperswithcode](https://paperswithcode.com/paper/unitedqa-a-hybrid-approach-for-open-domain), [paper](https://arxiv.org/pdf/2101.00178v1.pdf)
+	> - 기존 오픈도메인 retrieval-reader 프레임워크는 extractive 또는 generative reader만 고려하는데, 해당 논문에서는 두 가지 모두를 고려하는 방법을 제안
+	> - extractive과 generative reader을 모두 향상시키는 기술을 제안하는데, pretrained neural language model을 사용하고, 적절한 학습 방법을 사용하면 기존의 sota보다 성능이 훨씬 좋을 것이라는 생각에서 연구를 진행
+	> - extractive와 generative reader 각각의 대답을 적절히 combine해서 단일모델을 outperform
+	> - NaturalQuestions와 TriviaQA에서 각각 sota
+- UnifiedQA: Crossing Format Boundaries With a Simple QA System
+	> - [paperswithcode](https://paperswithcode.com/paper/unifiedqa-crossing-format-boundaries-with-a), [paper](https://arxiv.org/pdf/2005.00700v3.pdf), [code](https://github.com/allenai/unifiedqa)
+	> - 기존의 qa 연구를 보면 extractive span selection, multiple choice 등등 각각 다양한 형태에 대해서 태스크를 학습을 시키는데 이런 제한이 오히려 인공적이고 어쩌면 불필요하다고 판단되어서 이런 것들을 모두 통합하는 단일 pre-trained QA model인 UnifiedQA를 제안함
+	> - UNIFIEDQA는 4개의 포맷을 포괄하는 20개의 QA 데이터셋에 대해 잘 작동하고 각각의 데이터셋에 대해 학습한 8개의 다른 모델과 거의 비슷한 성능을 낸다
+	> - 12개의 학습에 사용되지 않은 데이터셋과 형태에 대해서도 UNIFIEDQA는 좋은 성능을 보임
+	> - 해당 모델을 특정한 모델에 대해 파인튜닝 했을 때 10 factoid 와 commonsense QA dataset에 대해 sota
+- Densely Connected Attention Propagation for Reading Comprehension
+	> - [paperswithcode](https://paperswithcode.com/paper/densely-connected-attention-propagation-for), [paper](https://arxiv.org/pdf/1811.04210v2.pdf), [code](https://github.com/vanzytay/NIPS2018_DECAPROP)
+	> - RC를 위한 densely connected neural architecture인 DECAPROP을 제안
+	> - 네트워크 내에서 각각의 레이어를 dense하게 연결함
+	> - residual skip-connectors가 아닌 attention을 사용해서 학습시킴
+	> - 위의 측면에서 Bidirectional Attention Connectors(BAC)라는 새로운 방법도 제안
+	> - NewsQA, Quasar-T, SearchQA, NarrativeQA에 대해 sota
+- Evidence Aggregation for answer Re-Ranking in Open-Domain Question Answering
+	> - [paperswithcode](https://paperswithcode.com/paper/evidence-aggregation-for-answer-re-ranking-in), [paper](https://arxiv.org/pdf/1711.05116v2.pdf), [code](https://github.com/shuohangwang/mprc)
+	> - open-domain questions: 1. 질문과 관련된 지문들 검색, 2. reading comprehension모델로 정답 추출
+	> - 몇몇 질문들은 다양한 소스에서의 근거를 조합해야 해결이 가능
+	> - 해당 논문에서는 다양한 지문을 통해 정답을 생성하는 두 개의 모델을 제안하는데, 각각의 모델은 answer reranking 접근법을 사용한다
+	> - answer reranking이란 기존의 sota QA 모델들로 수집한 정답 후보들을 reorder하는 것
+	> - strength-based re-ranking과 coverage-based re-ranking 방법 제안
+	> - Quasar-T, SearchQA, open-domain ver TriviaQA에서 sota
+- Reading Wikipedia to Answer Open-Domain Questions
+	> - [paperswithcode](https://paperswithcode.com/paper/reading-wikipedia-to-answer-open-domain), [paper](https://arxiv.org/pdf/1704.00051v2.pdf), [code](https://github.com/facebookresearch/ParlAI)
+	> - Open domain qa에 knowledge source로 Wikipedia를 사용해서 factoid question에 대한 정답을 Wikipedia article의 text span으로 해결하는 방법 제안
+	> - document retrieval 기술과 machine comprehension of text 기술을 조합한 방법
+	> - bigram hashing과 TF-IDF matching, multi-layer RNN 사용
+	> - multitask learning을 사용해서 성능이 향상되었다
+- SPARTA: Efficient Open-Domain Question Answering via Sparse Transformer Matching Retrieval
+	> - [paperswithcode](https://paperswithcode.com/paper/sparta-efficient-open-domain-question), [paper](https://arxiv.org/pdf/2009.13013v1.pdf)
+	> - neural ranking 모델들은 주로 dense vector nearest neighbor search 방식을 사용하지만 SPARTA는 sparse representation와 Inverted Index를 사용
+	> - expensive approximate vector search가 필요하지 않고 scalable neural retrieval이 가능한 모델을 학습할 수 있다
+	> - 이를 4개의 open domain qa task와 11개의 retrieval question answering task에 적용해보고, 영어와 중국어 데이터셋, SQuAD, NaturalQuestion, CMRC 등등에 대해서 sota

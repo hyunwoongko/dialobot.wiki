@@ -19,82 +19,82 @@ Dialobot의 사용자가 사전에 문서들을 업로드 → 위키나 각 질�
 |4|0|[AIHub-Commonsense](https://www.aihub.or.kr/aidata/84)| 10만개 수준의 한국어 QA 데이터셋|
 |5|+|[ARC](https://allenai.org/data/arc) | 다지선다 문제풀이 데이터셋|
 |6|+|[Story Cloze Text](https://competitions.codalab.org/competitions/15333) | 지문과 두 개의 결말을 주고 어떤게 맞는지 결정|
-|8|+|[SearchQA](https://arxiv.org/abs/1704.05179) | 카테고리, 검색결과, 질문과 정답 데이터셋|
-|9|+|[SQuAD2](https://github.com/facebookresearch/ParlAI/tree/master/parlai/tasks/squad2) | 문단이 주어졌을 때 질문과 정답 데이터셋|
-|11|1|[SQuAD](https://rajpurkar.github.io/SQuAD-explorer/) | 위키피디아에서 생성된 질문과 정답들<br> 정답은 주어진 지문 안에서 span으로 찾음|
-|12|2|[GLUE](https://paperswithcode.com/dataset/glue) | 내용 추가하기…|
-|13|3|[MS MARCO](https://microsoft.github.io/msmarco/) | Bing 질문과 사람이 작성한 정답 데이터셋|
-|14|4|[TriviaQA](http://nlp.cs.washington.edu/triviaqa/) | 위키피디아에서 수집한 텍스트 기반 질의응답 데이터셋|
-|15|6|[NewsQA](https://www.microsoft.com/en-us/research/project/newsqa-dataset/) | CNN 뉴스 관련 MRC 데이터셋<br> 정답이 없는 경우도 있음|
-|16|7|[RACE](https://www.cs.cmu.edu/~glai1/data/race/) | 영어 독해 데이터셋<br> 지문과 질문이 주어지는 사지선다 데이터셋|
-|17|8|[HotpotQA](https://hotpotqa.github.io/) | 영문 위키피디아에서 수집한 데이터셋<br> 지문의 여기 저기에서 정보를 수집|
-|18|9|[bAbI](https://research.fb.com/downloads/babi/) | 질문, 정답, 사실들이 주어진 데이터셋|
-|19|10|[Natural Questions](https://ai.google.com/research/NaturalQuestions) | 구글 및 위키 페이지에 관련된 질문과 이에 대한 long, short 대답 데이터셋|
-|20|11|[MCTest](https://mattr1.github.io/mctest/) | 이야기 데이터가 주어졌을 때(한 문단보다 길 수 있음) 사지선다 형식으로 질문과 답 쌍 데이터셋| 
-|21|12|[WikiQA](https://paperswithcode.com/dataset/wikiqa) | 위키피디아 기반 질문과 해당 위키 페이지 링크, 해당 페이지의 summary, 그리고 정답 span 데이터|
-|22|13|[CoQA](https://stanfordnlp.github.io/coqa/) | 주어진 passage에 대한 질문, 대답, 그리고 그에 대한 근거 데이터셋|
-|23|14|[SuperGLUE](https://paperswithcode.com/dataset/superglue) | GLUE와 유사하지만 GLUE보다 조금 더 어렵고 더 다양한 task를 커버하는 데이터셋|
-|24|17|[NarrativeQA](https://paperswithcode.com/dataset/narrativeqa) | 위키 summary, 원문 link, 질문, 대답으로 이루어진 데이터셋|
-|25|20|[CommonsenseQA](https://paperswithcode.com/dataset/commonsenseqa) | AMT로 생성한 상식 문제 데이터셋|
-|26|21|[DROP](https://paperswithcode.com/dataset/drop) | 위키피디아에서 수집한 passage와 질문, 그에 대한 답 데이터셋|
-|27|22|[SimpleQuestions](https://paperswithcode.com/dataset/simplequestions) | knowledge base이지만 factoid 질의응답 데이터셋이라 일단 추가함|
-|28|23|[CBT](https://paperswithcode.com/dataset/cbt) | 구텐베르크 book corpus 사용, 여러 문장을 문맥정보로 제공하고 질문과 정답 후보, 정답 데이터셋|
-|29|27|[ROCStories](https://paperswithcode.com/dataset/rocstories) | 짧은 이야기와 옳은 결말, 틀린 결말 데이터셋|
-|30|28|[COPA](https://paperswithcode.com/dataset/copa) | open domain에서 인과 관계 추론 task를 위한 전제와 두 후보 정답 데이터셋|
-|31|29|[QUASAR](https://paperswithcode.com/dataset/quasar-1) | QUASAR-S와 QUASAR-T로 구성된 데이터셋으로 S의 경우 빈칸을 채우는 task, T의 경우 문맥 데이터에서 질문에 대한 답을 찾는 task에 대한 데이터셋|
-|32|30|[WinoGrande](https://paperswithcode.com/dataset/winogrande) | 대명사가 어떤 것을 가리키는지 찾는 task에 대한 데이터셋<br> 특정 단어(trigger word)가 다른 두개의 문장이 주어지고 동일한 대명사가 무엇을 가리키는지에 대한 선택지 및 정답 데이터셋|
-|33|33|[MultiRC](https://paperswithcode.com/dataset/multirc) | passage가 여러 문장으로 주어지고 이에 대한 질문과 선지, 정답, 그리고 정답에 대한 이유 데이터셋|
-|34|34|[WikiReading](https://paperswithcode.com/dataset/wikireading) | 비정형 위키 데이터에서 텍스트 값 예측<br> document, property, 정답 데이터셋|
-|35|36|[BoolQ](https://paperswithcode.com/dataset/boolq) | 질문과 지문이 주어지면 이에 대한 예 아니오 답 데이터셋|
-|36|37|[CosmosQA](https://paperswithcode.com/dataset/cosmosqa) | 상식 기반 독해 데이터셋<br> 지문, 질문, 사지선다 정답 주어짐|
-|37|39|[SPIDER](https://paperswithcode.com/dataset/spider-1) | cross-domain text-to-sql 데이터셋|
-|38|40|[MRQA 2019](https://paperswithcode.com/dataset/mrqa-2019) | 독해 데이터셋<br> SQuAD, NewsQA, TriviaQA, SearchQA, HotpotQA, NaturalQuestions 데이터를 pooling한 데이터셋|
-|39|41|[TrecQA](https://paperswithcode.com/dataset/trecqa) | Text retrieval conference Question Answering<br> 상식 질의응답 데이터셋|
-|40|43|QUASAR-T | 29번 QUASAR에 포함되는 데이터셋|
-|41|45|[Social IQA](https://paperswithcode.com/dataset/social-iqa) | Social Interaction QA<br> 사회적 상식을 테스팅하는 데이터셋으로 문장과 질문, 대답으로 구성|
-|42|51|[ELI5](https://paperswithcode.com/dataset/eli5) | long-form 질의응답 데이터<br> 질문, 정답, 지문이 주어지는데 정답이 여러 문장으로 나올 수 있음|
-|43|52|[decaNLP](https://paperswithcode.com/dataset/decanlp) | Natural Language Decathlon이라고 질의응답, 기계번역, 요약, 자연어 이해, 감성 분석 등 열가지 태스크에 대한 benchmark 데이터셋)
-|44|55|[DREAM](https://paperswithcode.com/dataset/dream) | dialog가 지문으로 주어지고, 그에 대한 질문과 정답 데이터셋|
-|45|56|[BookTest](https://arxiv.org/pdf/1610.00956.pdf) | 23번 CBT와 유사하지만 더 큰 데이터셋|
-|46|57|[Who-did-what](https://paperswithcode.com/dataset/who-did-what) |  news corpus에서 데이터 수집<br> 같은 사건에 대한 두 개의 기사에서 한 기사는 맥락으로 사용하고 다른 한 기사는 질문 생성으로 사용한다<br> 지문, 질문, 선택지 데이터셋|
-|47|58|[ShARC](https://paperswithcode.com/dataset/sharc) | 시나리오(맥락), 질문, 정답 데이터셋|
-|48|64|[CODAH](https://paperswithcode.com/dataset/codah) | SWAG 형식의 상식 질의응답 데이터셋<br> description을 주고 문장을 주면 이어서 나올 선지를 선택하는 task|
-|49|71|[SelQA](https://paperswithcode.com/dataset/selqa) | 영문 위키 데이터 기반으로 문장 단위 대답을 얻을 수 있는 질문 및 대답 데이터셋|
-|50|73|[TACRED](https://paperswithcode.com/dataset/tacred) | RE 데이터셋, 크라우드 소싱<br> relation과 pos등의 정보가 태깅되어있음|
-|51|75|QUASAR-S | 19번 QUASAR에 포함된 데이터셋|
-|52|76|[ReClor](https://paperswithcode.com/dataset/reclor) | 문맥, 질문, 선지, 정답이 주어지는 graduate admission exam 데이터셋|
-|53|77|[ReQA](https://paperswithcode.com/dataset/reqa) | Retrieval QA<br> 질문과 지문 주어지고 정답은 지문에 포함됨|
-|54|82|[AmazonQA](https://paperswithcode.com/dataset/amazonqa) | Amazon dataset을 기반으로 review를 보고 질문에 대한 대답이 가능한지 가능하지 않은지 태깅해줌<br> 정답, 질문, 카테고리, 리뷰 등으로 구성|
-|55|85|[ANTIQUE](https://paperswithcode.com/dataset/antique) | yahoo 등에서 사용자들이 실제로 한 non-factoid(where who why 이런 것들) 질의응답 데이터셋|
-|56|91|[TweetQA](https://paperswithcode.com/dataset/tweetqa) | 기자들이 기사 작성을 위해 사용한 트윗들 수집, 사람들이 직접 질문과 답을 작성<br> 짧은 트윗과 질문, 그리고 절 단위 정답 데이터셋|
-|57|94|[[Quizbowl](https://paperswithcode.com/dataset/quizbowl) | 질문이 포함된 지문이 여러 문장과, 이에 대한 정답 데이터셋|
-|58|104|[ReviewQA](https://paperswithcode.com/dataset/reviewqa) | 호텔리뷰 질의응답 데이터셋|
-|59|105|[subjQA](https://paperswithcode.com/dataset/subjqa) | 주관적인? subjective 질문과 리뷰, 정답 스팬이 하이라이트 되어있는 데이터셋<br> 책, 영화, 장보기, 전자기기, 여행 등 6개의 도메인 데이터로 구성|
-|60|107|[MultiReQA](https://paperswithcode.com/dataset/multireqa) | retrieval 모델에 대한 데이터셋<br>  SQuAD데이터같은 데이터셋에서 answer sentence를 retrieve하는 task|
-|61|108|[OPIEC](https://paperswithcode.com/dataset/opiec) | 영문 위키에서 가져온 ie 데이터셋, pos, ner등 각종 태깅이 되어있다|
-|62|109|[ProtoQA](https://paperswithcode.com/dataset/protoqa) | FAMILY-FEUD라는 쇼를 기반으로 하는 상식 질의응답 데이터셋|
-|63|110|[QReCC](https://paperswithcode.com/dataset/qrecc) | 질의응답 데이터셋인데, 문맥에 구애받지 않도록 쿼리를 재작성한 데이터셋|
-|64|113|[WikiSuggest](https://paperswithcode.com/dataset/wikisuggest) | 구글 suggest api를 사용해서 질문 수집, 질문, 정답, 위키 지문 데이터셋|
-|65|114|[Dialog-based Language Learning dataset](https://paperswithcode.com/dataset/dialog-based-language-learning-dataset) | 모델이 학생처럼 학습할 수 있게, 질문하면 대답을 주고, 대답이 맞으면 보상을 주는 형식으로 (기본 정보나 질의응답에는 0, 정답이면 1을 태깅)|
-|66|124|[WikiHowQA](https://paperswithcode.com/dataset/wikihowqa) | answer selection 및 summarization task를 한 번에 학습할 수 있는 질의응답 데이터셋|
+|7|+|[SearchQA](https://arxiv.org/abs/1704.05179) | 카테고리, 검색결과, 질문과 정답 데이터셋|
+|8|+|[SQuAD2](https://github.com/facebookresearch/ParlAI/tree/master/parlai/tasks/squad2) | 문단이 주어졌을 때 질문과 정답 데이터셋|
+|9|1|[SQuAD](https://rajpurkar.github.io/SQuAD-explorer/) | 위키피디아에서 생성된 질문과 정답들<br> 정답은 주어진 지문 안에서 span으로 찾음|
+|10|2|[GLUE](https://paperswithcode.com/dataset/glue) | 내용 추가하기…|
+|11|3|[MS MARCO](https://microsoft.github.io/msmarco/) | Bing 질문과 사람이 작성한 정답 데이터셋|
+|12|4|[TriviaQA](http://nlp.cs.washington.edu/triviaqa/) | 위키피디아에서 수집한 텍스트 기반 질의응답 데이터셋|
+|13|6|[NewsQA](https://www.microsoft.com/en-us/research/project/newsqa-dataset/) | CNN 뉴스 관련 MRC 데이터셋<br> 정답이 없는 경우도 있음|
+|14|7|[RACE](https://www.cs.cmu.edu/~glai1/data/race/) | 영어 독해 데이터셋<br> 지문과 질문이 주어지는 사지선다 데이터셋|
+|15|8|[HotpotQA](https://hotpotqa.github.io/) | 영문 위키피디아에서 수집한 데이터셋<br> 지문의 여기 저기에서 정보를 수집|
+|16|9|[bAbI](https://research.fb.com/downloads/babi/) | 질문, 정답, 사실들이 주어진 데이터셋|
+|17|10|[Natural Questions](https://ai.google.com/research/NaturalQuestions) | 구글 및 위키 페이지에 관련된 질문과 이에 대한 long, short 대답 데이터셋|
+|18|11|[MCTest](https://mattr1.github.io/mctest/) | 이야기 데이터가 주어졌을 때(한 문단보다 길 수 있음) 사지선다 형식으로 질문과 답 쌍 데이터셋| 
+|19|12|[WikiQA](https://paperswithcode.com/dataset/wikiqa) | 위키피디아 기반 질문과 해당 위키 페이지 링크, 해당 페이지의 summary, 그리고 정답 span 데이터|
+|20|13|[CoQA](https://stanfordnlp.github.io/coqa/) | 주어진 passage에 대한 질문, 대답, 그리고 그에 대한 근거 데이터셋|
+|21|14|[SuperGLUE](https://paperswithcode.com/dataset/superglue) | GLUE와 유사하지만 GLUE보다 조금 더 어렵고 더 다양한 task를 커버하는 데이터셋|
+|22|17|[NarrativeQA](https://paperswithcode.com/dataset/narrativeqa) | 위키 summary, 원문 link, 질문, 대답으로 이루어진 데이터셋|
+|23|20|[CommonsenseQA](https://paperswithcode.com/dataset/commonsenseqa) | AMT로 생성한 상식 문제 데이터셋|
+|24|21|[DROP](https://paperswithcode.com/dataset/drop) | 위키피디아에서 수집한 passage와 질문, 그에 대한 답 데이터셋|
+|25|22|[SimpleQuestions](https://paperswithcode.com/dataset/simplequestions) | knowledge base이지만 factoid 질의응답 데이터셋이라 일단 추가함|
+|26|23|[CBT](https://paperswithcode.com/dataset/cbt) | 구텐베르크 book corpus 사용, 여러 문장을 문맥정보로 제공하고 질문과 정답 후보, 정답 데이터셋|
+|27|27|[ROCStories](https://paperswithcode.com/dataset/rocstories) | 짧은 이야기와 옳은 결말, 틀린 결말 데이터셋|
+|28|28|[COPA](https://paperswithcode.com/dataset/copa) | open domain에서 인과 관계 추론 task를 위한 전제와 두 후보 정답 데이터셋|
+|29|29|[QUASAR](https://paperswithcode.com/dataset/quasar-1) | QUASAR-S와 QUASAR-T로 구성된 데이터셋으로 S의 경우 빈칸을 채우는 task, T의 경우 문맥 데이터에서 질문에 대한 답을 찾는 task에 대한 데이터셋|
+|30|30|[WinoGrande](https://paperswithcode.com/dataset/winogrande) | 대명사가 어떤 것을 가리키는지 찾는 task에 대한 데이터셋<br> 특정 단어(trigger word)가 다른 두개의 문장이 주어지고 동일한 대명사가 무엇을 가리키는지에 대한 선택지 및 정답 데이터셋|
+|31|33|[MultiRC](https://paperswithcode.com/dataset/multirc) | passage가 여러 문장으로 주어지고 이에 대한 질문과 선지, 정답, 그리고 정답에 대한 이유 데이터셋|
+|32|34|[WikiReading](https://paperswithcode.com/dataset/wikireading) | 비정형 위키 데이터에서 텍스트 값 예측<br> document, property, 정답 데이터셋|
+|33|36|[BoolQ](https://paperswithcode.com/dataset/boolq) | 질문과 지문이 주어지면 이에 대한 예 아니오 답 데이터셋|
+|34|37|[CosmosQA](https://paperswithcode.com/dataset/cosmosqa) | 상식 기반 독해 데이터셋<br> 지문, 질문, 사지선다 정답 주어짐|
+|35|39|[SPIDER](https://paperswithcode.com/dataset/spider-1) | cross-domain text-to-sql 데이터셋|
+|36|40|[MRQA 2019](https://paperswithcode.com/dataset/mrqa-2019) | 독해 데이터셋<br> SQuAD, NewsQA, TriviaQA, SearchQA, HotpotQA, NauralQuestions 데이터를 pooling한 데이터셋|
+|37|41|[TrecQA](https://paperswithcode.com/dataset/trecqa) | Text retrieval conference Question Answering<br> 상식 질의응답 데이터셋|
+|38|43|QUASAR-T | 29번 QUASAR에 포함되는 데이터셋|
+|39|45|[Social IQA](https://paperswithcode.com/dataset/social-iqa) | Social Interaction QA<br> 사회적 상식을 테스팅하는 데이터셋으로 문장과 질문, 대답으로 구성|
+|40|51|[ELI5](https://paperswithcode.com/dataset/eli5) | long-form 질의응답 데이터<br> 질문, 정답, 지문이 주어지는데 정답이 여러 문장으로 나올 수 있음|
+|41|52|[decaNLP](https://paperswithcode.com/dataset/decanlp) | Natural Language Decathlon이라고 질의응답, 기계번역, 요약, 자연어 이해, 감성 분석 등 열가지 태스크에 대한 benchmark 데이터셋)
+|42|55|[DREAM](https://paperswithcode.com/dataset/dream) | dialog가 지문으로 주어지고, 그에 대한 질문과 정답 데이터셋|
+|43|56|[BookTest](https://arxiv.org/pdf/1610.00956.pdf) | 23번 CBT와 유사하지만 더 큰 데이터셋|
+|44|57|[Who-did-what](https://paperswithcode.com/dataset/who-did-what) |  news corpus에서 데이터 수집<br> 같은 사건에 대한 두 개의 기사에서 한 기사는 맥락으로 사용하고 다른 한 기사는 질문 생성으로 사용한다<br> 지문, 질문, 선택지 데이터셋|
+|45|58|[ShARC](https://paperswithcode.com/dataset/sharc) | 시나리오(맥락), 질문, 정답 데이터셋|
+|46|64|[CODAH](https://paperswithcode.com/dataset/codah) | SWAG 형식의 상식 질의응답 데이터셋<br> description을 주고 문장을 주면 이어서 나올 선지를 선택하는 task|
+|47|71|[SelQA](https://paperswithcode.com/dataset/selqa) | 영문 위키 데이터 기반으로 문장 단위 대답을 얻을 수 있는 질문 및 대답 데이터셋|
+|48|73|[TACRED](https://paperswithcode.com/dataset/tacred) | RE 데이터셋, 크라우드 소싱<br> relation과 pos등의 정보가 태깅되어있음|
+|49|75|QUASAR-S | 19번 QUASAR에 포함된 데이터셋|
+|50|76|[ReClor](https://paperswithcode.com/dataset/reclor) | 문맥, 질문, 선지, 정답이 주어지는 graduate admission exam 데이터셋|
+|51|77|[ReQA](https://paperswithcode.com/dataset/reqa) | Retrieval QA<br> 질문과 지문 주어지고 정답은 지문에 포함됨|
+|52|82|[AmazonQA](https://paperswithcode.com/dataset/amazonqa) | Amazon dataset을 기반으로 review를 보고 질문에 대한 대답이 가능한지 가능하지 않은지 태깅해줌<br> 정답, 질문, 카테고리, 리뷰 등으로 구성|
+|53|85|[ANTIQUE](https://paperswithcode.com/dataset/antique) | yahoo 등에서 사용자들이 실제로 한 non-factoid(where who why 이런 것들) 질의응답 데이터셋|
+|54|91|[TweetQA](https://paperswithcode.com/dataset/tweetqa) | 기자들이 기사 작성을 위해 사용한 트윗들 수집, 사람들이 직접 질문과 답을 작성<br> 짧은 트윗과 질문, 그리고 절 단위 정답 데이터셋|
+|55|94|[[Quizbowl](https://paperswithcode.com/dataset/quizbowl) | 질문이 포함된 지문이 여러 문장과, 이에 대한 정답 데이터셋|
+|56|104|[ReviewQA](https://paperswithcode.com/dataset/reviewqa) | 호텔리뷰 질의응답 데이터셋|
+|57|105|[subjQA](https://paperswithcode.com/dataset/subjqa) | 주관적인? subjective 질문과 리뷰, 정답 스팬이 하이라이트 되어있는 데이터셋<br> 책, 영화, 장보기, 전자기기, 여행 등 6개의 도메인 데이터로 구성|
+|58|107|[MultiReQA](https://paperswithcode.com/dataset/multireqa) | retrieval 모델에 대한 데이터셋<br>  SQuAD데이터같은 데이터셋에서 answer sentence를 retrieve하는 task|
+|59|108|[OPIEC](https://paperswithcode.com/dataset/opiec) | 영문 위키에서 가져온 ie 데이터셋, pos, ner등 각종 태깅이 되어있다|
+|60|109|[ProtoQA](https://paperswithcode.com/dataset/protoqa) | FAMILY-FEUD라는 쇼를 기반으로 하는 상식 질의응답 데이터셋|
+|61|110|[QReCC](https://paperswithcode.com/dataset/qrecc) | 질의응답 데이터셋인데, 문맥에 구애받지 않도록 쿼리를 재작성한 데이터셋|
+|62|113|[WikiSuggest](https://paperswithcode.com/dataset/wikisuggest) | 구글 suggest api를 사용해서 질문 수집, 질문, 정답, 위키 지문 데이터셋|
+|63|114|[Dialog-based Language Learning dataset](https://paperswithcode.com/dataset/dialog-based-language-learning-dataset) | 모델이 학생처럼 학습할 수 있게, 질문하면 대답을 주고, 대답이 맞으면 보상을 주는 형식으로 (기본 정보나 질의응답에는 0, 정답이면 1을 태깅)|
+|64|124|[WikiHowQA](https://paperswithcode.com/dataset/wikihowqa) | answer selection 및 summarization task를 한 번에 학습할 수 있는 질의응답 데이터셋|
 
 ### Cross-lingual / multilingual dataset
 |   |ref|  Name   |                                  Description                                  |
 |:-:|:-:|:-------:|:------------------------------------------------------------------------------|
-|7|+|[DuReader](https://ai.baidu.com/broad/subordinate?dataset=dureader) | 중국어 MRC 데이터셋|
-|10|+|[C3](https://dataset.org/c3/) | 중국어 다지선다 데이터셋|
-|1|32|[MLQA](https://paperswithcode.com/dataset/mlqa) | 영어, 아라비아어, 독일어, 스페인어, 힌디어, 베트남어, 중국어 간체에 대해서 동일한 qa dataset이 평균적으로 4가지 다른 언어로 존재|
-|2|44|[TyDi QA](https://paperswithcode.com/dataset/tydi-qa) | 11가지 언어 데이터셋|
-|3|49|[DRCD](https://paperswithcode.com/dataset/drcd) | 오픈도메인 독해 데이터셋, 중국어와 영어가 parallel하게 주어짐|
-|4|50|[XQuAD](https://paperswithcode.com/dataset/xquad) | 스페인어, 독일어, 그리스어, 러시아어, 터키어, 아라비아어, 베트남어, 태국어, 중국어, 힌디어에 대한 질의응답 데이터셋으로 문맥 지문과 정답 span, 그리고 질문 데이터로 구성됨|
-|5|62|[XQA](https://paperswithcode.com/dataset/xqa) | 영어, 중국어, 프랑스어, 독일어, 폴란드어, 포르투갈어, 러시아어, 타밀어, 우크라니아어 총 9개 언어로 구성된 질의응답 데이터셋|
-|6|74|[Wikiconv](https://paperswithcode.com/dataset/wikiconv) | Wiki contributor 간의 대화 말뭉치<br> 영어, 독일어, 러시아어, 중국어, 그리스어 지원|
-|7|79|[FQuAD](https://paperswithcode.com/dataset/fquad) | 프랑스어 독해 데이터셋|
-|8|89|[MKQA](https://paperswithcode.com/dataset/mkqa) | 영어, 아라비아어, 덴마크어, 독일어, 스페인어, 핀란드어, 프랑스어, 히브리어, 헝가리어, 이탈리아어, 일본어, 앙코르어, 한국어, 말레이시아어, 네덜란드어, 노르웨이어, 폴란드어, 포르투갈어, 러시아어, 스웨덴어, 태국어, 터키어, 베트남어, 중국어, 홍콩중국어, 간체중국어 총 26개 언어 질의응답 데이터셋|
-|9|96|[XTREME](https://paperswithcode.com/dataset/xtreme) | 12 종류 언어와 9 task로 이루어진 multilingual transfer learning 데이터셋|
-|10|106|[KLEJ](https://paperswithcode.com/dataset/klej) | 폴란드어 자연어 이해 task 데이터셋|
-|11|121|[RELX](https://paperswithcode.com/dataset/relx) | 영어, 프랑스어, 독일어, 스페인어, 터키어로 구성된 관계 분류 데이터셋|
-|12|125|[XOR-TYDI QA](https://paperswithcode.com/dataset/xor-tydi-qa) | TyDi QA 질문을 기반으로 생성한 데이터셋, TyDi QA보다 다루는 언어는 더 적음|
+|1|+|[DuReader](https://ai.baidu.com/broad/subordinate?dataset=dureader) | 중국어 MRC 데이터셋|
+|2|+|[C3](https://dataset.org/c3/) | 중국어 다지선다 데이터셋|
+|3|32|[MLQA](https://paperswithcode.com/dataset/mlqa) | 영어, 아라비아어, 독일어, 스페인어, 힌디어, 베트남어, 중국어 간체에 대해서 동일한 qa dataset이 평균적으로 4가지 다른 언어로 존재|
+|4|44|[TyDi QA](https://paperswithcode.com/dataset/tydi-qa) | 11가지 언어 데이터셋|
+|5|49|[DRCD](https://paperswithcode.com/dataset/drcd) | 오픈도메인 독해 데이터셋, 중국어와 영어가 parallel하게 주어짐|
+|6|50|[XQuAD](https://paperswithcode.com/dataset/xquad) | 스페인어, 독일어, 그리스어, 러시아어, 터키어, 아라비아어, 베트남어, 태국어, 중국어, 힌디어에 대한 질의응답 데이터셋으로 문맥 지문과 정답 span, 그리고 질문 데이터로 구성됨|
+|7|62|[XQA](https://paperswithcode.com/dataset/xqa) | 영어, 중국어, 프랑스어, 독일어, 폴란드어, 포르투갈어, 러시아어, 타밀어, 우크라니아어 총 9개 언어로 구성된 질의응답 데이터셋|
+|8|74|[Wikiconv](https://paperswithcode.com/dataset/wikiconv) | Wiki contributor 간의 대화 말뭉치<br> 영어, 독일어, 러시아어, 중국어, 그리스어 지원|
+|9|79|[FQuAD](https://paperswithcode.com/dataset/fquad) | 프랑스어 독해 데이터셋|
+|10|89|[MKQA](https://paperswithcode.com/dataset/mkqa) | 영어, 아라비아어, 덴마크어, 독일어, 스페인어, 핀란드어, 프랑스어, 히브리어, 헝가리어, 이탈리아어, 일본어, 앙코르어, 한국어, 말레이시아어, 네덜란드어, 노르웨이어, 폴란드어, 포르투갈어, 러시아어, 스웨덴어, 태국어, 터키어, 베트남어, 중국어, 홍콩중국어, 간체중국어 총 26개 언어 질의응답 데이터셋|
+|11|96|[XTREME](https://paperswithcode.com/dataset/xtreme) | 12 종류 언어와 9 task로 이루어진 multilingual transfer learning 데이터셋|
+|12|106|[KLEJ](https://paperswithcode.com/dataset/klej) | 폴란드어 자연어 이해 task 데이터셋|
+|13|121|[RELX](https://paperswithcode.com/dataset/relx) | 영어, 프랑스어, 독일어, 스페인어, 터키어로 구성된 관계 분류 데이터셋|
+|14|125|[XOR-TYDI QA](https://paperswithcode.com/dataset/xor-tydi-qa) | TyDi QA 질문을 기반으로 생성한 데이터셋, TyDi QA보다 다루는 언어는 더 적음|
 
 ### 모든 데이터셋
 |   |  Name   |                                  Description                                  |
@@ -256,12 +256,12 @@ Dialobot의 사용자가 사전에 문서들을 업로드 → 위키나 각 질�
 	> - entity-aware self-attention mechanism을 제안하는데, 어텐션을 계산할 때 token의 타입(단어, 엔티티)을 고려
 	> - Open Entity, TACRED, CoNLL-2003, ReCoRD, SQuAD 1.1 등의 데이터셋에 대해 sota 찍음
 - DEBERTA: Decoding-Enhanced BERT with Disentangled Attention
-> - [paperswithcode](https://paperswithcode.com/paper/deberta-decoding-enhanced-bert-with), [paper](https://arxiv.org/pdf/2006.03654v3.pdf ), [code](https://github.com/microsoft/DeBERTa)
-> - BERT와 RoBERTa 모델을 개선한 버전, 두가지 novel technique 제안
-> - disentangled attention mechanism: 각각의 단어를 두 개의 벡터를 가지고 표현하는데, 각각의 벡터는 내용과 위치 정보를 담는다
-> - enhanced masked decoder: decoding layer에서 절대적인 위치를 학습시키는데에 사용한다
-> - new virtual adversarial training method 제안
-> - MNLI, SQuAD, RACE에서 성능 향상을 보였고 SuperGLUE에서 사람보다 높은 성능을 냈다
+	> - [paperswithcode](https://paperswithcode.com/paper/deberta-decoding-enhanced-bert-with), [paper](https://arxiv.org/pdf/2006.03654v3.pdf ), [code](https://github.com/microsoft/DeBERTa)
+	> - BERT와 RoBERTa 모델을 개선한 버전, 두가지 novel technique 제안
+	> - disentangled attention mechanism: 각각의 단어를 두 개의 벡터를 가지고 표현하는데, 각각의 벡터는 내용과 위치 정보를 담는다
+	> - enhanced masked decoder: decoding layer에서 절대적인 위치를 학습시키는데에 사용한다
+	> - new virtual adversarial training method 제안
+	> - MNLI, SQuAD, RACE에서 성능 향상을 보였고 SuperGLUE에서 사람보다 높은 성능을 냈다
 - TANDA: Transfer and Adapt Pre-Trained Transformer Model for Answer Sentence Selection
 	> - [paperswithcode](https://paperswithcode.com/paper/tanda-transfer-and-adapt-pre-trained), [paper](https://arxiv.org/pdf/1911.04118v2.pdf), [code](https://github.com/alexa/wqa_tanda)
 	> - 기학습된 트랜스포머 모델을 자연어처리 태스크에 맞게 파인튜닝하는 새로운 방법인 TANDA를 제안

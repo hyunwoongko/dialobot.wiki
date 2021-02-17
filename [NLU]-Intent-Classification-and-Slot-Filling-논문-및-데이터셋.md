@@ -22,7 +22,7 @@
 - 링크
     - [https://github.com/sz128/slot_filling_and_intent_detection_of_SLU](https://github.com/sz128/slot_filling_and_intent_detection_of_SLU)
     - 논문 : [https://www.aclweb.org/anthology/N19-1380.pdf](https://www.aclweb.org/anthology/N19-1380.pdf)
-- 요약: 페이스북에서 제공한  3가지 언어로 각각 English(43k), Spinish(8.6k), Thai(5k)를 포함한 wheather, alarm, reminder를 도메인을 가진 데이터
+- 요약: 페이스북에서 제공한  3가지 언어로 각각 English(43k), Spinish(8.6k), Thai(5k)를 포함한 weather, alarm, reminder를 도메인을 가진 데이터
 ![facebook](https://user-images.githubusercontent.com/47970983/108066413-a7f81b80-70a2-11eb-854b-47e62d4bfb7b.png)
 
 ## 1-4. AIHUb 한국어 대화 데이터셋

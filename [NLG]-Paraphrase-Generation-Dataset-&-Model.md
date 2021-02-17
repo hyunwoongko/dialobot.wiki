@@ -44,7 +44,7 @@
 
        - ![image](https://user-images.githubusercontent.com/55227984/107508323-2d338a00-6be4-11eb-8919-17edba3f06bf.png)
 
-수정중....
+
 
 ### 데이터셋
 
@@ -62,7 +62,7 @@
   * 영어가 아닌 큰 규모의 데이터셋을 neural machine tranlslation을 이용하여 english-english pair로 변환 (Wieting et al. (2017) 방법 사용)
 
 * ### [PAWS-X](https://github.com/google-research-datasets/paws/tree/master/pawsx)
-
+ ![image](https://user-images.githubusercontent.com/55227984/108197885-485f4600-715e-11eb-92be-46d0b4cd92f8.png)
   * 한국어를 포함한 영어, 불어, 스페인어, 독일어, 중국어, 일어 데이터셋 제공
   * 위키피디아와 Quora Quenstion Pairs(QQP) 데이터셋에 기초하고 있음.
 
@@ -72,7 +72,7 @@
   * 400,000개의 데이터셋 사용
   * 영어로만 제공
 
-* ## [Parabank](http://decomp.io/projects/parabank/)
+* ## [Parabank](https://nlp.jhu.edu/parabank/)
 
   * 영어로만 이루어진 데이터셋으로 40억개의 문장으로 이루어진 데이터셋
   * paranmt의 방식대로 nmt를 사용하여 데이터 생성. 하지만 lexical constraints를 nmt decoding 방식에 적용하여 human judgement를 통해 paranmt 보다 더 좋은 데이터셋임을 증명

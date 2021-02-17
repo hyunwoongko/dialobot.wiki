@@ -57,22 +57,22 @@
   * 데이터셋은 training 백만개 정도의 문장 pair 으로 이루어져 있고 development, test은 천개정도의 문장 pair 로 이루어져있음 
 
 * ### [Paranmt-50m](https://www.cs.cmu.edu/~jwieting/)
-
+![paranmt](https://user-images.githubusercontent.com/55227984/108198945-a4769a00-715f-11eb-83b8-af861a43dc59.png)
   * english - english pair로 이루어진 5천만개 데이터셋
   * 영어가 아닌 큰 규모의 데이터셋을 neural machine tranlslation을 이용하여 english-english pair로 변환 (Wieting et al. (2017) 방법 사용)
 
 * ### [PAWS-X](https://github.com/google-research-datasets/paws/tree/master/pawsx)
- ![image](https://user-images.githubusercontent.com/55227984/108197885-485f4600-715e-11eb-92be-46d0b4cd92f8.png)
+ ![PAWS-X](https://user-images.githubusercontent.com/55227984/108197885-485f4600-715e-11eb-92be-46d0b4cd92f8.png)
   * 한국어를 포함한 영어, 불어, 스페인어, 독일어, 중국어, 일어 데이터셋 제공
   * 위키피디아와 Quora Quenstion Pairs(QQP) 데이터셋에 기초하고 있음.
 
 * ### [Quora Question Pairs](https://www.quora.com/q/quoradata/First-Quora-Dataset-Release-Question-Pairs)
-
+![image](https://user-images.githubusercontent.com/55227984/108198860-80b35400-715f-11eb-99b4-3eb920d695e4.png)
   * Quora에 올라오는 여러 질문은 사실상 비슷한 질문이기 때문에 좋은 Answer를 주기 위해서는 새롭게 생성된 질문이 원래의 질문과 같은 의미인지 즉, paraphrase 한 것 인지 판단하는 것이 중요하기 때문에 kaggle competition에 사용
   * 400,000개의 데이터셋 사용
   * 영어로만 제공
 
-* ## [Parabank](https://nlp.jhu.edu/parabank/)
+* ### [Parabank](https://nlp.jhu.edu/parabank/)
 
   * 영어로만 이루어진 데이터셋으로 40억개의 문장으로 이루어진 데이터셋
   * paranmt의 방식대로 nmt를 사용하여 데이터 생성. 하지만 lexical constraints를 nmt decoding 방식에 적용하여 human judgement를 통해 paranmt 보다 더 좋은 데이터셋임을 증명

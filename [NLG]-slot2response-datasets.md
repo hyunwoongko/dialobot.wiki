@@ -2,7 +2,7 @@
 - 영어
 - Question to SPARQL template
 - SPARQL template는 slot 형태로 손쉽게 변환이 가능할 것 같음
-- ![](https://i.ibb.co/VT46Tkj/2021-02-24-8-04-35.png)
+- ![](https://i.ibb.co/ZTD6RpP/2021-02-24-8-26-06.png)
 
 2. AI Hub 대화 데이터
 - 한국어

@@ -22,3 +22,8 @@ Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Q. Weinberger ; Proceedings of the 34th 
 ### Maximum Calibration Error (MCE): confidence와 accuracy의 차이를 줄이려는 목적
 - 모든 bin(예측을 M개의 bin으로 쪼갬)들 중에서 calibration gap이 가장 큰 bin
 - ECE는 모든 gap의 가중평균
+### Negative log likelihood: 딥러닝에서의 cross entropy loss
+
+## 3.  Observing Miscalibration
+인과관계를 보일수는 없지만 increased model capacity와 lack of regularization으로 인해서 miscalibration이 심해지는 현상을 확인할 수 있다.
+![Image 2021-02-24 at 9 25 PM](https://user-images.githubusercontent.com/24715877/109000296-dbf8bf80-76e6-11eb-8cc2-30d0a6c9fca6.jpg)

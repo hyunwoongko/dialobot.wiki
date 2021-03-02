@@ -56,3 +56,7 @@ Platt scaling의 확장으로 0보다 큰 T라는 스칼라 변수를 사용한�
 ![Image 2021-03-02 at 12 58 AM](https://user-images.githubusercontent.com/24715877/109523258-7e9fac80-7af2-11eb-8c81-11a619565ca6.jpg)<br>
 T는 temperature의 t로 softmax를 soften한다. 
 <a href="https://gityunjae.github.io/study/2020/12/04/temperature/">temperature와 softmax</a>
+
+![Image 2021-03-02 at 11 13 PM](https://user-images.githubusercontent.com/24715877/109661163-0813b500-7bad-11eb-9b2a-54ac6e4a7399.jpg)
+
+여기서는 nn.MulConstant를 사용해서 temperature scaling을 구현

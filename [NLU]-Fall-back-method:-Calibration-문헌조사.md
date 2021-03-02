@@ -55,3 +55,4 @@ zi가 softmax 이전의 logit 벡터라고 했을 때 Matrix scaling은 각각�
 Platt scaling의 확장으로 0보다 큰 T라는 스칼라 변수를 사용한다.<br>
 ![Image 2021-03-02 at 12 58 AM](https://user-images.githubusercontent.com/24715877/109523258-7e9fac80-7af2-11eb-8c81-11a619565ca6.jpg)<br>
 T는 temperature의 t로 softmax를 soften한다. 
+<a href="https://gityunjae.github.io/study/2020/12/04/temperature/">temperature와 softmax</a>

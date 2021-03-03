@@ -105,7 +105,7 @@
   - summarization model을 distill하는 세 가지 방법이 있음
     - BERT를 direct distill함
     - pseudo-labeling 통해 distill함
-    - shrink and fine-tune(SFT): fine-tuning하기보다 parameter를 copy함
+    - shrink and fine-tune(SFT): distill하기보다 parameter를 copy하고 fine-tuning함
 
   - 이 세 가지 방법을 distillation of Pegasus와 BART에 대해서 비교함
   - SFT가 CNN/Daily Mail dataset에서 knowledge distillation과 pseudo-labeling보다 더 좋은 성능을 보였음

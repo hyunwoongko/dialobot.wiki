@@ -168,7 +168,9 @@
 
     ![distillbart_tb8](https://user-images.githubusercontent.com/55227276/109809786-0f4dc800-7c6c-11eb-91f5-a3c7cc3a3f14.PNG)
 
-  - when does Pseudo-Labeling help preformance?
+  - when does Pseudo-Labeling help performance?
+
+    ![distillbart_tb10](https://user-images.githubusercontent.com/55227276/109810113-766b7c80-7c6c-11eb-9f4c-f6aede847a82.PNG)
 
   - do changes to kd-loss improve preformance?
 

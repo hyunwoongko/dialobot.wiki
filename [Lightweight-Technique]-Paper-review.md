@@ -74,6 +74,8 @@
 
 - Method
 
+  - 
+
 
 
 3. Patient Knowledge Distillation for BERT Model Compression
@@ -98,7 +100,81 @@
 >
 > url: https://arxiv.org/pdf/2010.13002.pdf
 
+- Abstract
 
+  - summarization model을 distill하는 세 가지 방법이 있음
+    - BERT를 direct distill함
+    - pseudo-labeling 통해 distill함
+    - shrink and fine-tune(SFT): fine-tuning하기보다 parameter를 copy함
+
+  - 이 세 가지 방법을 distillation of Pegasus와 BART에 대해서 비교함
+  - SFT가 CNN/Daily Mail dataset에서 knowledge distillation과 pseudo-labeling보다 더 좋은 성능을 보였음
+  - 그러나 더 추상적인 XSUM dataset에서는 pseudo-labeling보다 낮은 성능을 보였음
+
+- Experimental Setup
+
+  - CNN, XSUM에 대해 실험
+  - CNN 요약은 3개의 긴 문장으로 돼있고 문서의 첫부분 텍스트와 비슷한 경향이 있음
+  - XSUM 요약은 BBC 뉴스기사에서 제거된 첫 번째 문장임
+  - 둘 다 요약의 길이가 짧고 XSUM이 CNN보다 더 abstractive한 요약임
+  - Generation and Evalutaion
+    - distilled models에 beam search를 사용
+    - summary quality를 평가하기 위해 rouge_scorer 패키지 사용
+    - BART paper와 다르게 tokenize나 scoring전에 summary를 preprocessing하지 않음(약간 점수가 더 낮아짐)
+    - 속도 비교를 위해 summaries per second를 측정함(batch 32, mixed precision for BART on 1 GPU, full precision for Pegasus)
+  - Translation Experimetns
+    - WMT 2016 English-Romanian Dataset 사용
+    - mBART(많은 언어에 대해 pre-trained, 두 언어에 대해 fine-tuned), Marian(처음부터 두 언어에 대해 trained) 두 개를 teacher로 함
+    - post-processing이 되지 않은 BLEU로 평가함
+  - Training
+    - 5 epoch가 끝나거나 4번의 연속적인 평가에서 validation score가 더 증가하지 않으면 학습을 멈춤
+    - full sized encoder를 사용할때는 parameters를 training하는 동안 freeze함
+    - initial experiments에는 큰 효과가 없지만 fine-tuning은 5배 빠르게 만듦
+    - positional and token embeddings도 freeze함
+  - Effort
+    - 다 똑같은 공수를 들이지는 않았고 잘되는게 있으면 그걸 많이 함
+  - Model Notation
+    - dBART-12-3 : teacher가 BART이고, 12 encoder layers와 3 decoder layers라는 뜻
+
+- Results
+
+  ![distillbart_tb5](https://user-images.githubusercontent.com/55227276/109809409-9babbb00-7c6b-11eb-8220-4ae3e658941b.PNG)
+
+  - 다른 task들에 대한 3개 approach 성능임
+
+  - CNN에 SFT가 둘 다 좋았고
+
+  - XSUM에서는 BART, KD가 좋았고, Pegasus, PL이 좋았음
+
+  - EN-RO translation dataset에서는 PL이 teacher model로 가장 좋았음
+
+    ![distillbart_tb6_tb7](https://user-images.githubusercontent.com/55227276/109809491-b0884e80-7c6b-11eb-87c9-b209e36bd668.PNG)
+
+  - XSUM과 CNN에서의 다른 많은 student model에 대한 score와 inference time임
+
+  - distillation method와 관계없이 주어진 size에서 best student를 나타내는 표임
+
+  - context의 3/4는 minor performance losses와 significant speedups가 관계있어보였음
+
+  - XSUM에서 12-3과 12-6 BART student가 teacher보다 93% 성능이 좋았고 43% 빨랐음, 반면 Pegasus student는 teahcer의 ROOUGE-2 point보다 더 떨어졌음
+
+  - CNN에서 12-6 BART student는 teacher보다 좋았으며 Pegasus는 teacher과 비슷했음
+
+  - tb5보다 tb6에서 BART/XSUM 12-3 student가 더 좋은 점수를 보임
+
+- Analysis
+
+  - how does initialization impact distillation?
+
+    ![distillbart_tb8](https://user-images.githubusercontent.com/55227276/109809786-0f4dc800-7c6c-11eb-91f5-a3c7cc3a3f14.PNG)
+
+  - when does Pseudo-Labeling help preformance?
+
+  - do changes to kd-loss improve preformance?
+
+  - inference time analysis
+
+- Conclusion
 
 
 
@@ -122,13 +198,14 @@
 
 > author: Tianlong Chen, Jonathan Frankle, Shiyu Chang, Sijia Liu, Yang Zhang, Zhangyang Wang, Michael Carbin
 >
-> year: 2020
+> year: 2019
 >
 > volume: 2007.12223v2
 >
 > url: https://arxiv.org/pdf/2007.12223.pdf
 
-
+- Abstract
+  - 
 
 
 
@@ -170,3 +247,18 @@
 >
 > url: https://arxiv.org/pdf/1910.06188.pdf
 
+
+
+
+
+---
+
+BERT-of-Theseus: Compressing BERT by Progressive Module Replacing
+
+> author: Canwen Xu, Wangchunshu Zhou, Tao Ge, Furu Wei, Ming Zhou
+>
+> year: 2020
+>
+> volume: 2002.02925v4
+>
+> url: https://arxiv.org/pdf/2002.02925.pdf

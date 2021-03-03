@@ -154,7 +154,7 @@
 
   - distillation method와 관계없이 주어진 size에서 best student를 나타내는 표임
 
-  - context의 3/4는 minor performance losses와 significant speedups가 관계있어보였음
+  - context의 3/4는 performance losses와 significant speedup에서 minor한 성능을 보임
 
   - XSUM에서 12-3과 12-6 BART student가 teacher보다 93% 성능이 좋았고 43% 빨랐음, 반면 Pegasus student는 teahcer의 ROOUGE-2 point보다 더 떨어졌음
 

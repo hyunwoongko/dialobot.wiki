@@ -42,3 +42,19 @@
   - modify 1 : fallback이 아닌 문장 299개, 틀린 문장 1문장
     - 661번 문장 : I want to see Shattered Image. / T : Search screening event / P : Search creative work
   - modify 5 : fallback이 아닌 문장 289개, 틀린 문장 0문장
+
+# 1-2. Number of Retriever Training Data
+- 각 라벨별로 1, 5, 10, 20, 50, 100, 200, 500, 1000, 1500, 2000개씩 샘플링하여 학습 진행 후 test set으로 평가
+
+| model \ metrics | accuracy | precision | recall | f1 score |
+|---|:---:|---:|---:|---:|
+| count 1 |0.16143|0.71429|0.16143|0.22377|
+| count 5 | **0.42429** | 0.85382 | **0.42429** | **0.52842** |
+| count 1  | 0.38571 | 0.71236 | 0.38571 | 0.47446 |
+| count 1  | 0.24286 | 0.707937 | 0.24286 | 0.31500 |
+| count 1  | 0.41143 | **1.0** | 0.41143 | 0.51364 |
+| count 1 
+| count 1 
+| count 1 
+| count 1 
+| count 1 

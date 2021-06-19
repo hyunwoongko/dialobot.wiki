@@ -52,7 +52,7 @@
 | count 5 | 0.11 |0.88095 | 0.11 | 0.18623 |
 | count 10 | 0.19 |0.95238 | 0.19 | 0.29542 |
 | count 20 | 0.24429 |0.95330 | 0.24429 | 0.36679 |
-| count 50 | 0.35 |0.99730 | 0.35 | 0.48341 |
+| count 50 | 0.35 |0.99730 | 0.35 | **0.48341** |
 | count 100 | 0.44286 |0.99762 | 0.44286 | 0.58372 |
 | count 200 | 0.49571 |0.99248 | 0.49571 | 0.63778 |
 | count 500 | 0.59857 |0.98378 | 0.59857 | 0.73136 |
@@ -60,9 +60,17 @@
 | count 1500 | 0.73714 |0.98719 | 0.73714 | 0.83792 |
 | count 2000 | 0.74143 |0.98529 | 0.74143 | 0.83933 |
 
+- **f1 score를 기준으로 Data 100개 이상부터는 Retriver의 성능이 좋음**
+
 # 2. KLUE Dataset
 
-# 2-1. Number of Retriever Training Data
+# 2-1. Classifier Result
+
+| model \ metrics | accuracy | precision | recall | f1 score |
+|---|:---:|---:|---:|---:|
+| classifier | 0.17679 | 0.47005 | 0.17679 | 0.10454 |
+
+# 2-2. Number of Retriever Training Data
 - 각 라벨별로 1, 5, 10, 20, 50, 100, 200, 500, 1000, 1500, 2000개씩 샘플링하여 학습 진행 후 test set으로 평가
 
 | model \ metrics | accuracy | precision | recall | f1 score |
@@ -71,13 +79,15 @@
 | count 5 | 0.02526 | 0.71324 | 0.02526 | 0.03568 |
 | count 10 | 0.03580 | 0.71657 | 0.03580 | 0.05348 |
 | count 20 | 0.04535 | 0.57540 | 0.04535 | 0.07096 |
-| count 50 | 0.08378 | 0.61427 | 0.08378 | 0.12684 |
+| count 50 | 0.08378 | 0.61427 | 0.08378 | **0.12684** |
 | count 100 | 0.13682 | 0.61278 | 0.13682 | 0.20231 |
 | count 200 | 0.16998 | 0.59426 | 0.16998 | 0.24300 |
 | count 500 | 0.24465 | 0.62758 | 0.24465 | 0.32909 |
 | count 1000 | 0.29900 | 0.63976 | 0.29900 | 0.38222 |
 | count 1500 | 0.33732 | 0.64509 | 0.33732 | 0.41909 |
 | count 2000 | 0.35149 | 0.64760 | 0.35149 | 0.42604 |
+
+- **f1 score를 기준으로 Data 50개 이상부터는 Retriver의 성능이 좋음**
 
 # 3. Retriever classification Model 별 비교
 - sentence transformers에서 제공하는 4가지 모델(distiluse-base-multilingual-cased-v1, distiluse-base-multilingual-cased-v2, paraphrase-multilingual-MiniLM-L12-v2, paraphrase-multilingual-mpnet-base-v2) 별 성능 비교

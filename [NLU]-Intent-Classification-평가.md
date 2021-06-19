@@ -59,3 +59,17 @@
 | count 1000 | 0.67571 |0.98320 | 0.67571 | 0.79303 |
 | count 1500 | 0.73714 |0.98719 | 0.73714 | 0.83792 |
 | count 2000 | 0.74143 |0.98529 | 0.74143 | 0.83933 |
+
+# 2. KLUE Dataset
+
+# 3. Retriever classification Model 별 비교
+- sentence transformers에서 제공하는 4가지 모델(distiluse-base-multilingual-cased-v1, distiluse-base-multilingual-cased-v2, paraphrase-multilingual-MiniLM-L12-v2, paraphrase-multilingual-mpnet-base-v2) 별 성능 비교
+- Dataset : SNIPS(영어), KLUE(한국어)
+
+- SNIPS Dataset
+| model \ metrics | accuracy | precision | recall | f1 score |
+|---|:---:|---:|---:|---:|
+| distiluse-v1 |  |  |  |  |
+| distiluse-v1 |  |  |  |  |
+| distiluse-v1 |  |  |  |  |
+| distiluse-v1 |  |  |  |  |

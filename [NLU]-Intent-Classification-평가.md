@@ -67,9 +67,20 @@
 - Dataset : SNIPS(영어), KLUE(한국어)
 
 - SNIPS Dataset
-| model \ metrics | accuracy | precision | recall | f1 score |
-|---|:---:|---:|---:|---:|
-| distiluse-v1 |  |  |  |  |
-| distiluse-v1 |  |  |  |  |
-| distiluse-v1 |  |  |  |  |
-| distiluse-v1 |  |  |  |  |
+
+| model \ metrics | Dimension | Size | accuracy | precision | recall | f1 score |
+|---|:---:|---:|---:|---:|---:|---:|
+| distiluse-v1 | 512 | 482M | 0.74 | **0.99157** | 0.74 | 0.84187 |
+| distiluse-v2 | 512 | 481M | 0.74143 | 0.98529 | 0.74143 | 0.83933 |
+| MiniLM-v2 | 384 | 418M | 0.83571 | 0.96972 | 0.83571 | 0.89044 |
+| mpnet-v2 | 768 | 969M | **0.87429** | 0.96084 | **0.87429** | **0.91296** |
+
+
+- KLUE Dataset
+
+| model \ metrics | Dimension | Size | accuracy | precision | recall | f1 score |
+|---|:---:|---:|---:|---:|---:|---:|
+| distiluse-v1 | 512 | 482M | 0.24487 | **0.72749** | 0.24487 | 0.34646 |
+| distiluse-v2 | 512 | 481M | 0.35149 | 0.64760 | 0.35149 | 0.42604 |
+| MiniLM-v2 | 384 | 418M | 0.47031 | 0.55158 | 0.47031 | 0.48690 |
+| mpnet-v2 | 768 | 969M | **0.52333** | 0.63587 | **0.52333** | **0.55492** |

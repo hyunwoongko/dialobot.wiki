@@ -81,6 +81,7 @@
 
 # 3. Retriever classification Model 별 비교
 - sentence transformers에서 제공하는 4가지 모델(distiluse-base-multilingual-cased-v1, distiluse-base-multilingual-cased-v2, paraphrase-multilingual-MiniLM-L12-v2, paraphrase-multilingual-mpnet-base-v2) 별 성능 비교
+  - https://www.sbert.net/docs/pretrained_models.html
 - Dataset : SNIPS(영어), KLUE(한국어)
 
 - SNIPS Dataset

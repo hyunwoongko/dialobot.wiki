@@ -62,6 +62,23 @@
 
 # 2. KLUE Dataset
 
+# 2-1. Number of Retriever Training Data
+- 각 라벨별로 1, 5, 10, 20, 50, 100, 200, 500, 1000, 1500, 2000개씩 샘플링하여 학습 진행 후 test set으로 평가
+
+| model \ metrics | accuracy | precision | recall | f1 score |
+|---|:---:|---:|---:|---:|
+| count 1 | 0.00121 | 0.21943 | 0.00121 | 0.00240 |
+| count 5 | 0.02526 | 0.71324 | 0.02526 | 0.03568 |
+| count 10 | 0.03580 | 0.71657 | 0.03580 | 0.05348 |
+| count 20 | 0.04535 | 0.57540 | 0.04535 | 0.07096 |
+| count 50 | 0.08378 | 0.61427 | 0.08378 | 0.12684 |
+| count 100 | 0.13682 | 0.61278 | 0.13682 | 0.20231 |
+| count 200 | 0.16998 | 0.59426 | 0.16998 | 0.24300 |
+| count 500 | 0.24465 | 0.62758 | 0.24465 | 0.32909 |
+| count 1000 | 0.29900 | 0.63976 | 0.29900 | 0.38222 |
+| count 1500 | 0.33732 | 0.64509 | 0.33732 | 0.41909 |
+| count 2000 | 0.35149 | 0.64760 | 0.35149 | 0.42604 |
+
 # 3. Retriever classification Model 별 비교
 - sentence transformers에서 제공하는 4가지 모델(distiluse-base-multilingual-cased-v1, distiluse-base-multilingual-cased-v2, paraphrase-multilingual-MiniLM-L12-v2, paraphrase-multilingual-mpnet-base-v2) 별 성능 비교
 - Dataset : SNIPS(영어), KLUE(한국어)

@@ -93,6 +93,7 @@
 - sentence transformers에서 제공하는 4가지 모델(distiluse-base-multilingual-cased-v1, distiluse-base-multilingual-cased-v2, paraphrase-multilingual-MiniLM-L12-v2, paraphrase-multilingual-mpnet-base-v2) 별 성능 비교
   - https://www.sbert.net/docs/pretrained_models.html
 - Dataset : SNIPS(영어), KLUE(한국어)
+- fallback threshold : 0.6
 
 - SNIPS Dataset
 
@@ -103,7 +104,6 @@
 | MiniLM-v2 | 384 | 418M | 0.83571 | 0.96972 | 0.83571 | 0.89044 |
 | mpnet-v2 | 768 | 969M | **0.87429** | 0.96084 | **0.87429** | **0.91296** |
 
-
 - KLUE Dataset
 
 | model \ metrics | Dimension | Size | accuracy | precision | recall | f1 score |
@@ -112,3 +112,92 @@
 | distiluse-v2 | 512 | 481M | 0.35149 | 0.64760 | 0.35149 | 0.42604 |
 | MiniLM-v2 | 384 | 418M | 0.47031 | 0.55158 | 0.47031 | 0.48690 |
 | mpnet-v2 | 768 | 969M | **0.52333** | 0.63587 | **0.52333** | **0.55492** |
+
+
+# 4. Retriever classification fallback score 별 비교
+
+## SNIPS
+
+- distiluse-v1 Model
+
+| fallback \ metrics | accuracy | precision | recall | f1 score |
+|---|---:|---:|---:|---:|
+| 0.4 | 0.97143 | 0.97989 | 0.97143 | **0.97558** |
+| 0.5 | 0.92286 | 0.98783 | 0.92286 | 0.95382 |
+| 0.6 | 0.74 | 0.99157 | 0.74 | 0.84187 |
+
+- distiluse-v2 Model
+
+| fallback \ metrics | accuracy | precision | recall | f1 score |
+|---|---:|---:|---:|---:|
+| 0.4 | 0.96286 | 0.96865 | 0.96286 | 0.96558 |
+| 0.5 | 0.91571 | 0.98150 | 0.91571 | 0.94720 |
+| 0.6 | 0.74143 | 0.98529 | 0.74143 | 0.83933 |
+
+- MiniLM-v2
+
+| fallback \ metrics | accuracy | precision | recall | f1 score |
+|---|---:|---:|---:|---:|
+| 0.4 | 0.94| 0.94198 | 0.94 | 0.94016 |
+| 0.5 | 0.92429 | 0.94724 | 0.92429 | 0.93431 |
+| 0.6 | 0.83571 | 0.96972 | 0.83571 | 0.89044 |
+
+- mpnet-v2
+
+| fallback \ metrics | accuracy | precision | recall | f1 score |
+|---|---:|---:|---:|---:|
+| 0.4 | 0.94714 | 0.94802 | 0.94714 | 0.94710 |
+| 0.5 | 0.93571 | 0.94832 | 0.93571 | 0.94141 |
+| 0.6 | 0.87429 | 0.96084 | 0.87429 | 0.91296 |
+
+- Total result
+
+| model \ metrics | fallback | Dimension | Size | accuracy | precision | recall | f1 score |
+|---|:---:|---:|---:|---:|---:|---:|---:|
+| distiluse-v1 |  | 512 | 482M | 0.74 | **0.99157** | 0.74 | 0.84187 |
+| distiluse-v2 |  | 512 | 481M | 0.74143 | 0.98529 | 0.74143 | 0.83933 |
+| MiniLM-v2 |  | 384 | 418M | 0.83571 | 0.96972 | 0.83571 | 0.89044 |
+| mpnet-v2 |  | 768 | 969M | **0.87429** | 0.96084 | **0.87429** | **0.91296** |
+
+## KLUE
+
+- distiluse-v1 Model
+
+| fallback \ metrics | accuracy | precision | recall | f1 score |
+|---|---:|---:|---:|---:|
+| 0.4 | 0.97143 | 0.97989 | 0.97143 | **0.97558** |
+| 0.5 | 0.92286 | 0.98783 | 0.92286 | 0.95382 |
+| 0.6 | 0.24487 | 0.72749 | 0.24487 | 0.34646 |
+
+- distiluse-v2 Model
+
+| fallback \ metrics | accuracy | precision | recall | f1 score |
+|---|---:|---:|---:|---:|
+| 0.4 | 0.96286 | 0.96865 | 0.96286 | 0.96558 |
+| 0.5 | 0.91571 | 0.98150 | 0.91571 | 0.94720 |
+| 0.6 | 0.35149 | 0.64760 | 0.35149 | 0.42604 |
+
+- MiniLM-v2
+
+| fallback \ metrics | accuracy | precision | recall | f1 score |
+|---|---:|---:|---:|---:|
+| 0.4 | 0.94| 0.94198 | 0.94 | 0.94016 |
+| 0.5 | 0.92429 | 0.94724 | 0.92429 | 0.93431 |
+| 0.6 | 0.47031 | 0.55158 | 0.47031 | 0.48690 |
+
+- mpnet-v2
+
+| fallback \ metrics | accuracy | precision | recall | f1 score |
+|---|---:|---:|---:|---:|
+| 0.4 | 0.94714 | 0.94802 | 0.94714 | 0.94710 |
+| 0.5 | 0.93571 | 0.94832 | 0.93571 | 0.94141 |
+| 0.6 | 0.52333 | 0.63587 | 0.52333 | 0.55492 |
+
+- Total result
+
+| model \ metrics | fallback | Dimension | Size | accuracy | precision | recall | f1 score |
+|---|:---:|---:|---:|---:|---:|---:|---:|
+| distiluse-v1 |  | 512 | 482M | 0.74 | **0.99157** | 0.74 | 0.84187 |
+| distiluse-v2 |  | 512 | 481M | 0.74143 | 0.98529 | 0.74143 | 0.83933 |
+| MiniLM-v2 |  | 384 | 418M | 0.83571 | 0.96972 | 0.83571 | 0.89044 |
+| mpnet-v2 |  | 768 | 969M | **0.87429** | 0.96084 | **0.87429** | **0.91296** |
